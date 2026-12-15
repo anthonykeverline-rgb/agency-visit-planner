@@ -427,6 +427,13 @@
     color:var(--muted);letter-spacing:.03em;margin-bottom:3px;display:flex;align-items:center;gap:5px;
   }
   .map-preview-route-name{font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:13px;margin-bottom:3px;}
+  .map-preview-completed-toggle{
+    display:flex;justify-content:space-between;align-items:center;padding:9px 14px;cursor:pointer;
+    border-bottom:1px solid var(--line);background:var(--paper);
+    font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:12.5px;color:var(--ink-soft);
+  }
+  .map-preview-completed-toggle:hover{background:var(--route-soft);}
+  .map-preview-item-done{opacity:.75;}
   .map-preview-stop-list{list-style:none;margin:4px 0 0;padding:0;}
   .map-preview-stop-row{
     display:flex;align-items:center;gap:6px;padding:6px 0;border-top:1px solid var(--line);cursor:grab;
@@ -515,6 +522,7 @@ const state = {
   mapBuildMode: false,
   mapSelectedIds: [],
   mapHighlightedRouteId: null,
+  mapCompletedOpen: false, // whether the Completed section in the Map tab's Routes-by-date panel is expanded
   mapLastView: null, // {lat,lng,zoom} captured before a "soft" re-render (like toggling build mode) so we can restore it instead of re-fitting bounds
   mapProvider: 'leaflet', // 'leaflet' | 'google' — set at render time based on whether a Google Maps key is configured
   repGateStep: 'pick', // 'pick' | 'pin' | 'new'
@@ -2593,31 +2601,24 @@ function renderMapTab(){
 function renderMapPreviewPanel(){
   const myRoutes = state.routes.filter(r => r.ownerId === state.currentRepId && r.date);
   const sorted = myRoutes.slice().sort((a,b) => a.date.localeCompare(b.date));
+  const openRoutes = sorted.filter(r => !r.completed);
+  const doneRoutes = sorted.filter(r => r.completed);
   const todayStr = toDateStr(new Date());
   const highlighted = state.mapHighlightedRouteId;
+  // A highlighted route that's been completed has to stay visible, so it forces the section open.
+  const completedOpen = state.mapCompletedOpen || doneRoutes.some(r => r.id === highlighted);
 
-  let html = '<div class="map-preview-panel">'+
-    '<div class="map-preview-header">'+
-      '<span>Routes by date</span>'+
-      (highlighted ? '<button class="ghost sm" data-action="clear-map-highlight">Show all</button>' : '')+
-    '</div>'+
-    '<div class="map-preview-scroll">';
-
-  if(sorted.length === 0){
-    html += '<div class="addr" style="padding:12px;">No dated routes yet — routes you assign a date to (from the Routes calendar, or "Build a route" here) will show up as a quick scrollable list here.</div>';
-  } else if(sorted.length < 2){
-    html += '<div class="addr" style="padding:12px;">Drag-and-drop between dates needs at least two dated routes to move stops between.</div>';
-  }
-  sorted.forEach(r => {
+  const renderCard = r => {
     const stops = r.stops.map((s,i) => ({ agency: agencyById(s.agencyId), index:i })).filter(x => x.agency);
     const dateObj = new Date(r.date+'T00:00:00');
     const dateLabel = dateObj.toLocaleDateString(undefined, { weekday:'short', month:'short', day:'numeric' });
     const isToday = r.date === todayStr;
     const active = highlighted === r.id;
-    html += '<div class="map-preview-item'+(active?' map-preview-item-active':'')+'" data-route-drop="'+r.id+'">'+
+    // Stops can only be dropped onto routes that are still open.
+    let html = '<div class="map-preview-item'+(active?' map-preview-item-active':'')+(r.completed?' map-preview-item-done':'')+'"'+(r.completed ? '' : ' data-route-drop="'+r.id+'"')+'>'+
       '<div data-action="highlight-map-route" data-id="'+r.id+'" style="cursor:pointer;">'+
         '<div class="map-preview-date">'+dateLabel+(isToday?' <span class="owner-chip">today</span>':'')+'</div>'+
-        '<div class="map-preview-route-name">'+escapeHtml(r.name)+(r.completed?' <span class="stamp visited-in-person">Done</span>':'')+'</div>'+
+        '<div class="map-preview-route-name">'+escapeHtml(r.name)+'</div>'+
       '</div>';
     if(active){
       html += '<div class="addr" style="margin:2px 0 4px;">Drag a stop onto another date to move it, or use the dropdown.</div>';
@@ -2628,7 +2629,7 @@ function renderMapPreviewPanel(){
           '<div class="stop-body" style="min-width:0;"><div class="stop-name">'+escapeHtml(a.name)+'</div></div>'+
           '<select class="mono" style="font-size:11px;padding:3px 4px;" data-action="move-stop-to-route" data-source-route="'+r.id+'" data-index="'+index+'">'+
             '<option value="">Move to…</option>'+
-            sorted.filter(other=>other.id!==r.id).map(other => {
+            openRoutes.filter(other=>other.id!==r.id).map(other => {
               const d = new Date(other.date+'T00:00:00').toLocaleDateString(undefined,{month:'short',day:'numeric'});
               return '<option value="'+other.id+'">'+d+' — '+escapeHtml(other.name)+'</option>';
             }).join('')+
@@ -2647,8 +2648,31 @@ function renderMapPreviewPanel(){
         (stops.length ? ': '+stops.slice(0,2).map(x=>escapeHtml(x.agency.name)).join(', ')+(stops.length>2?'…':'') : '')+
       '</div>';
     }
-    html += '</div>';
-  });
+    return html + '</div>';
+  };
+
+  let html = '<div class="map-preview-panel">'+
+    '<div class="map-preview-header">'+
+      '<span>Routes by date</span>'+
+      (highlighted ? '<button class="ghost sm" data-action="clear-map-highlight">Show all</button>' : '')+
+    '</div>'+
+    '<div class="map-preview-scroll">';
+
+  // Completed routes tuck away here so what's coming up stays easy to reach.
+  if(doneRoutes.length){
+    html += '<div class="map-preview-completed-toggle" data-action="toggle-map-completed">'+
+      '<span>'+(completedOpen ? '\u25BE' : '\u25B8')+' Completed</span><span class="owner-chip">'+doneRoutes.length+'</span></div>';
+    if(completedOpen) html += doneRoutes.map(renderCard).join('');
+  }
+
+  if(sorted.length === 0){
+    html += '<div class="addr" style="padding:12px;">No dated routes yet — routes you assign a date to (from the Routes calendar, or "Build a route" here) will show up as a quick scrollable list here.</div>';
+  } else if(openRoutes.length === 0){
+    html += '<div class="addr" style="padding:12px;">Nothing upcoming — every dated route is completed.</div>';
+  } else if(openRoutes.length < 2){
+    html += '<div class="addr" style="padding:12px;">Drag-and-drop between dates needs at least two open routes to move stops between.</div>';
+  }
+  html += openRoutes.map(renderCard).join('');
   html += '</div></div>';
   return html;
 }
@@ -3538,6 +3562,17 @@ function onGlobalClick(e){
     render();
   }
   else if(action === 'clear-map-highlight'){ state.mapHighlightedRouteId = null; render(); }
+  else if(action === 'toggle-map-completed'){
+    const hr = state.routes.find(r => r.id === state.mapHighlightedRouteId);
+    const forcedOpen = !!(hr && hr.completed);
+    if(state.mapCompletedOpen || forcedOpen){
+      state.mapCompletedOpen = false;
+      if(forcedOpen) state.mapHighlightedRouteId = null; // collapsing hides it, so drop the spotlight too
+    } else {
+      state.mapCompletedOpen = true;
+    }
+    render();
+  }
   else if(action === 'retry-map-geocode'){
     const scope = state.mapViewScope;
     const list = (scope === 'all' ? state.agencies : myAgencies()).filter(a => a.address);
