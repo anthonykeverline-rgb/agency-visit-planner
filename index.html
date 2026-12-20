@@ -736,6 +736,169 @@
     #agency-search::placeholder{font-size:10.5px;}
   }
 
+
+  /* Territory planning */
+  .wide-tab .page-body:has(.fw-tiles){max-width:1450px}
+  .fw-title{margin:2px 0 18px;align-items:center}
+  .fw-title h1{font-size:28px;letter-spacing:-.04em}
+  .fw-title .addr{font-size:14px;margin-top:3px}
+  .fw-title button{padding:10px 17px;font-size:13px}
+  .fw-actions{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+  .fw-tiles{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-bottom:20px}
+  button.fw-tile{
+    display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;
+    gap:5px;text-align:left;padding:17px 19px;border-radius:var(--radius);border:1px solid var(--line);
+    background:white;color:var(--ink);font-size:14px;letter-spacing:-.015em;min-width:0
+  }
+  button.fw-tile.navy{background:var(--ink);color:white;border-color:var(--ink)}
+  button.fw-tile:hover{border-color:var(--route);box-shadow:0 3px 10px #06234212;}
+  button.fw-tile.navy:hover{background:#10375f}
+  .fw-tile strong{font-size:34px;letter-spacing:-1.3px;line-height:1.12;font-variant-numeric:tabular-nums;color:var(--route-dark)}
+  .fw-tile.navy strong{color:var(--lime)}
+  .fw-tile.red strong{color:var(--pending)}
+  .fw-tile small{font-weight:500;color:var(--muted);font-size:12px}
+  .fw-tile.navy small{color:#d6edff}
+  .fw-columns{display:grid;grid-template-columns:1.08fr 1fr;gap:18px;align-items:start}
+  .fw-columns>div,.fw-modal>*,.fw-report>*,.fw-columns *{min-width:0}
+  .fw-panel,.fw-modal,.fw-report,.fw-history,.fw-day,.fw-settings{overflow-wrap:anywhere}
+  .fw-panel .addr,.fw-history .addr{line-height:1.45}
+  .fw-head{gap:10px;align-items:center;margin-bottom:12px}
+  .fw-head h2,.fw-settings h3,.fw-start h2{font-size:18px}
+  .fw-head select{font-size:12px;font-weight:600}
+  .fw-appointment,.fw-item,.fw-line{display:flex;align-items:center;gap:10px;border-top:1px solid var(--line);padding:13px 0}
+  .fw-line{justify-content:space-between;gap:8px;font-size:13px;font-weight:700;color:var(--ink-soft);padding:9px 0}
+  .fw-line>b,.fw-line>button{flex:none}
+  .fw-item:last-child,.fw-appointment:last-child{padding-bottom:2px}
+  .fw-item .fw-actions{gap:2px}
+  .fw-grow{flex:1;min-width:0}
+  .fw-appointment{align-items:flex-start;gap:14px}
+  .fw-appointment .fw-grow{border-left:2px solid #c8def9;padding-left:14px}
+  .fw-appointment .fw-actions{margin-top:8px;gap:5px}
+  .fw-time{font-size:13px;font-weight:700;line-height:1.4;color:var(--ink);width:76px;flex:none;font-variant-numeric:tabular-nums}
+  .fw-time small,.fw-minor,.fw-hint{font-size:12px;color:var(--muted);font-weight:500}
+  .fw-time small{display:block;padding-top:3px}
+  .fw-reason,.fw-text{font-size:14px;font-weight:600;margin:5px 0;line-height:1.38;white-space:pre-line}
+  .fw-reason{color:#32577d;font-size:13px}
+  .fw-tag{display:inline-flex;align-items:center;padding:4px 9px;font-size:11.5px;font-weight:700;color:var(--route-dark);background:var(--route-soft);border-radius:20px;margin:1px 4px 1px 0}
+  .fw-tag.late{color:#932d27;background:var(--pending-soft)}
+  .fw-tag.good,.fw-confirmed{color:var(--confirmed);background:var(--confirmed-soft);border-color:#c2e5d3}
+  button.fw-link{background:transparent;color:var(--route-dark);font-size:14px;padding:0;border:0;border-radius:4px;text-align:left;overflow-wrap:anywhere;display:inline;line-height:1.4;min-height:0;max-width:100%}
+  button.fw-link:hover{background:transparent;text-decoration:underline}
+  .fw-appointment .fw-link,.agency-name button.fw-link{font-size:16px;color:var(--ink);letter-spacing:-.02em}
+  .fw-task .fw-link{font-size:12.5px;font-weight:600}
+  .fw-pad{margin-top:11px}
+  .fw-panel summary,.fw-modal summary,.fw-day summary,.csv-guidance summary{cursor:pointer;color:var(--route-dark);font-weight:700;font-size:13px}
+  .fw-panel summary{font-size:15px}
+  .fw-panel[open] summary,.fw-modal details[open] summary{margin-bottom:8px}
+  .fw-modal{padding:0 22px 20px;max-height:91svh;overscroll-behavior:contain}
+  .fw-modal>*+*{margin-top:12px}
+  .fw-dialog-head{position:sticky;inset-block-start:0;z-index:1;display:flex;align-items:center;gap:10px;justify-content:space-between;border-bottom:1px solid var(--line);background:white;padding:16px 0 11px}
+  .fw-dialog-head h3{font-size:18px;margin:0}
+  .fw-modal .modal-actions{position:sticky;bottom:-20px;background:white;margin-top:10px;padding:12px 0;border-top:1px solid var(--line)}
+  .fw-label,.fw-check{font:600 12.5px/1.4 var(--sans);letter-spacing:0;text-transform:none;color:var(--ink-soft);margin:0;min-width:0}
+  .fw-label{display:grid;gap:5px;align-content:start}
+  .fw-label input,.fw-label select,.fw-label textarea{font:400 14px/1.3 var(--sans);min-width:0;width:100%;min-height:38px;border:1px solid var(--line-strong);border-radius:10px;padding:8px 10px;color:var(--ink);background:white}
+  .fw-label textarea,.fw-copy{resize:vertical}
+  .fw-check{display:flex;align-items:center;gap:7px;min-height:35px}
+  .fw-check input{width:16px;height:16px;flex:none}
+  .fw-two,.fw-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+  .fw-options{grid-template-columns:repeat(auto-fit,minmax(min(205px,100%),1fr));margin:15px 0}
+  .fw-notice,.fw-brief,.fw-day{color:var(--ink-soft);background:#f1f7ff;padding:12px 14px;border-radius:12px;font-size:13px;line-height:1.5}
+  .fw-day{margin:14px 0}
+  .fw-day .fw-notice{margin:5px 0;padding:7px 10px}
+  .fw-day .fw-finish{font-size:15px;font-weight:700;color:var(--ink)}
+  .fw-day .addr,.fw-day details{margin-top:6px}
+  .fw-brief{display:grid;gap:6px}
+  .fw-danger,#fw-error{color:#952920;background:var(--pending-soft)}
+  #fw-error{padding:9px 12px;border-radius:10px;font-size:13px}
+  #fw-error:empty{display:none}
+  .fw-copy{display:block;width:100%;margin:12px 0;line-height:1.55}
+  .fw-history{border-top:1px solid var(--line);padding:10px 0 3px;font-size:13px}
+  .fw-history p{margin:6px 0;white-space:pre-line}
+  .fw-subtitle{font-size:15px;font-weight:700;margin-top:16px}
+  .fw-duration{font-size:12px;padding:5px 6px}
+  .fw-pin{margin-top:6px}
+  .fw-pin button{margin-top:5px;font:600 12px var(--sans);color:var(--route-dark);padding:6px 9px;border-radius:20px;background:var(--route-soft);border:0;cursor:pointer}
+  .fw-filter{font-size:13px;max-width:230px;font-weight:600;color:var(--route-dark);padding:10px}
+  .map-search-wrap{flex:1;min-width:min(100%,260px)}
+  .fw-view{margin-bottom:16px}
+  .fw-report table{margin-top:12px}
+  .fw-report :is(td,th):not(:first-child){text-align:right;font-variant-numeric:tabular-nums}
+  .fw-report td{font-size:14px}
+  .fw-report .fw-period{font-size:14px;font-weight:600;margin:8px 0 12px}
+  .fw-report .fw-brief strong{font-size:18px}
+  .agency-tools{flex-wrap:wrap}
+  .agency-card-footer{gap:1px;padding-inline:12px}
+  .agency-card-footer .sm{padding-inline:8px}
+  .fw-day .row-between{align-items:center}
+  .toast{max-width:95vw;width:max-content}
+  @media (max-width:1050px){
+    .fw-tile small{font-size:11.5px}
+    button.fw-tile{padding:13px}
+    .fw-columns{gap:12px}
+    .tabs{gap:clamp(8px,2vw,22px)}
+    .agency-tools .fw-filter{max-width:195px}
+    .fw-panel{padding:16px}
+  }
+  @media (max-width:850px){
+    .fw-columns{display:block}
+    .tabs .tab-btn{font-size:11px;letter-spacing:.01em;gap:4px}
+    .tabs{gap:9px;justify-content:space-between}
+    .fw-tiles{gap:8px}
+    .fw-tile strong{font-size:28px}
+    button.fw-tile{font-size:13px}
+    .agency-tools .search-wrap{flex-basis:100%;order:-1}
+    .fw-minor{font-size:12px}
+  }
+  @media(max-width:720px){
+    .tabs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:1px}
+    .tabs .tab-btn{font-size:clamp(9px,2.5vw,11px);letter-spacing:0;text-transform:none}
+    .fw-filter,.agency-tools .fw-filter{max-width:none;flex:1;min-width:0;width:100%}
+    .map-search-wrap{flex-basis:100%;order:-1}
+    .fw-tiles{grid-template-columns:repeat(6,minmax(0,1fr));margin-bottom:12px}
+    .fw-tile{grid-column:span 2}
+    .fw-tile:nth-child(n+4){grid-column:span 3}
+    .fw-tiles .fw-tile{gap:3px;justify-content:flex-start}
+    .fw-title h1{font-size:25px}
+    .fw-title{margin-bottom:14px}
+    .fw-title .addr{font-size:13px}
+    .fw-title button{font-size:12px;padding:8px 12px}
+    .agency-tools .scope-toggle{width:auto}
+    .fw-modal .fw-label :is(input,textarea,select){font-size:16px}
+    .fw-day .fw-line{flex-wrap:wrap}
+  }
+  @media(max-width:550px){
+    .fw-title{align-items:center;gap:9px}
+    .fw-title h1{font-size:24px}
+    .fw-tiles .fw-tile{font-size:12px;padding:11px 9px;border-radius:14px}
+    .fw-tile small{font-size:11px}
+    .fw-tiles .fw-tile strong{font-size:26px}
+    .fw-panel{padding:14px}
+    .fw-head h2{font-size:16px}
+    .fw-head select{max-width:49%}
+    .fw-time{width:63px;font-size:12px}
+    .fw-appointment{gap:7px}
+    .fw-appointment .fw-grow{padding-left:10px}
+    .fw-item{gap:6px}
+    .fw-item .fw-actions{flex-direction:column-reverse}
+    .fw-two{grid-template-columns:1fr;gap:10px}
+    .fw-modal{padding-inline:14px}
+    .fw-modal .modal-actions{bottom:-18px}
+    .agency-tools .scope-toggle{width:100%}
+    .route-complete-row{flex-wrap:wrap}
+    .fw-report th{letter-spacing:0;font-size:10px}
+    .fw-report td{font-size:12px}
+    .fw-view .scope-toggle{width:100%}
+    .fw-view .scope-toggle button{font-size:12px;padding-inline:7px}
+  }
+  @media print{
+    body{background:white}
+    .masthead,.fw-view,.fw-report .fw-actions,.fw-report .fw-copy,.toast{display:none}
+    .fw-report{border:none;box-shadow:none}
+    #fw-print-text{white-space:pre-line;display:block}
+  }
+
+
 </style>
 </head>
 <body>
@@ -746,7 +909,7 @@
 <script>
 // ---------- state ----------
 const state = {
-  tab: 'agencies',
+  tab: 'today',
   agencies: [],
   routes: [],
   visits: [],
@@ -1146,38 +1309,18 @@ async function rebuildSegments(){
 }
 
 
-function visitsForAgencyYear(agencyId, year){
-  return state.visits.filter(v => v.agencyId === agencyId && new Date(v.date).getFullYear() === year);
+function visitsForAgencyYear(agencyId,year){
+  return state.visits.filter(v=>v.agencyId===agencyId&&v.type==='in-person'&&(!v.repId||v.repId===agencyById(agencyId)?.ownerId)&&localDay(v.date).getFullYear()===year&&v.date.slice(0,10)<=todayKey());
 }
-function lastVisit(agencyId){
-  const vs = state.visits.filter(v => v.agencyId === agencyId).sort((a,b)=> new Date(b.date)-new Date(a.date));
-  return vs[0] || null;
-}
+function lastVisit(id){return officeVisits(id)[0]||null}
 function yearStats(year){
-  const mine = myAgencies();
-  const total = mine.length;
-  const myIds = new Set(mine.map(a=>a.id));
-  const visitedIds = new Set(state.visits.filter(v => myIds.has(v.agencyId) && new Date(v.date).getFullYear() === year).map(v=>v.agencyId));
-  const visitedCount = visitedIds.size;
-  const pct = total ? Math.round((visitedCount/total)*1000)/10 : 0;
-  const byType = {'in-person':0,'virtual':0,'phone':0};
-  state.visits.filter(v => myIds.has(v.agencyId) && new Date(v.date).getFullYear() === year).forEach(v => { byType[v.type] = (byType[v.type]||0)+1; });
-  return { total, visitedCount, pct, byType, visitedIds };
+  const mine=myAgencies(),total=mine.length,vs=ownVisits().filter(v=>localDay(v.date).getFullYear()===year);
+  const visitedIds=new Set(vs.filter(v=>v.type==='in-person').map(v=>v.agencyId));
+  const byType={'in-person':0,virtual:0,phone:0};
+  vs.forEach(v=>{if(v.type in byType)byType[v.type]++});
+  return {total,visitedIds,visitedCount:visitedIds.size,pct:total?Math.round(visitedIds.size/total*1000)/10:0,byType};
 }
-
-function staleAgencies(){
-  const days = state.settings.staleDays || 30;
-  const cutoff = Date.now() - days*24*60*60*1000;
-  return myAgencies().filter(a => {
-    const lv = lastVisit(a.id);
-    return !lv || new Date(lv.date).getTime() < cutoff;
-  }).sort((a,b) => {
-    const la = lastVisit(a.id), lb = lastVisit(b.id);
-    const ta = la ? new Date(la.date).getTime() : -Infinity;
-    const tb = lb ? new Date(lb.date).getTime() : -Infinity;
-    return ta - tb;
-  });
-}
+function staleAgencies(){return myAgencies().filter(a=>needsVisit(a.id)).sort((a,b)=>nextVisit(a.id).localeCompare(nextVisit(b.id)))}
 
 // ---------- CSV import ----------
 function normalizeHeader(h){ return h.toLowerCase().replace(/[^a-z]/g,''); }
@@ -1295,6 +1438,9 @@ function applyChangesToAgency(a, changes){
 function mergeAgencies(keepId, dropId){
   const keep = agencyById(keepId), drop = agencyById(dropId);
   if(!keep || !drop || keep === drop) return;
+  const db=fieldStore();db.tasks.forEach(t=>{if(t.agencyId===dropId)t.agencyId=keepId});
+  if(db.profiles[dropId]&&!db.profiles[keepId])db.profiles[keepId]=db.profiles[dropId];
+  storeField();
   ['address','phone','principal'].forEach(f => { if(!keep[f] && drop[f]) keep[f] = drop[f]; });
   state.visits.forEach(v => { if(v.agencyId === dropId) v.agencyId = keepId; });
   state.routes.forEach(r => {
@@ -1321,7 +1467,8 @@ function buildReconcilePlan(rawRows){
   let skipped = 0, csvDuplicates = 0;
   rawRows.forEach(raw => {
     const m = mapRow(raw);
-    const key = agencyKey(m.name);
+    const nameKey=agencyKey(m.name);if(!nameKey){skipped++;return;}
+    const key=nameKey+'|'+addrKey(m.address);
     if(!key){ skipped++; return; }
     if(csvMap.has(key)){
       csvDuplicates++;
@@ -1334,7 +1481,7 @@ function buildReconcilePlan(rawRows){
 
   const groupBy = list => {
     const m = new Map();
-    list.forEach(a => { const k = agencyKey(a.name); if(!k) return; if(!m.has(k)) m.set(k, []); m.get(k).push(a); });
+    list.forEach(a => { const k = agencyKey(a.name)+'|'+addrKey(a.address); if(!k) return; if(!m.has(k)) m.set(k, []); m.get(k).push(a); });
     return m;
   };
   const groups = groupBy(mine), otherGroups = groupBy(others);
@@ -1375,7 +1522,7 @@ function buildReconcilePlan(rawRows){
     if(usedW.has(c.wi) || usedA.has(c.agency.id)) return;
     usedW.add(c.wi); usedA.add(c.agency.id);
     pairs.push({ wi:c.wi, agencyId:c.agency.id, reasons:c.reasons,
-      type: csvMap.has(agencyKey(c.agency.name)) ? 'skip' : 'adopt', strong: c.reasons.length >= 2 });
+      type: csvMap.has(agencyKey(c.agency.name)+'|'+addrKey(c.agency.address)) ? 'skip' : 'adopt', strong: false });
   });
   const csvLookalikes = (adds.length > 1 && adds.length <= 600) ? findPossibleMatches(adds).length : 0;
 
@@ -1445,21 +1592,21 @@ function openReconcilePreviewModal(plan){
   const notes = [];
   if(unchanged) notes.push(unchanged+' agenc'+(unchanged===1?'y matches':'ies match')+' the CSV already and won\u2019t change.');
   if(plan.skipped) notes.push(plan.skipped+' CSV row'+(plan.skipped===1?' without a name was':'s without a name were')+' skipped.');
-  if(plan.csvDuplicates) notes.push(plan.csvDuplicates+' repeated name'+(plan.csvDuplicates===1?'':'s')+' in the CSV '+(plan.csvDuplicates===1?'was':'were')+' combined (later rows win).');
+  if(plan.csvDuplicates) notes.push(plan.csvDuplicates+' repeated office'+(plan.csvDuplicates===1?'':'s')+' in the CSV '+(plan.csvDuplicates===1?'was':'were')+' combined (later rows win).');
   if(plan.csvLookalikes) notes.push(plan.csvLookalikes+' pair'+(plan.csvLookalikes===1?'':'s')+' of new rows look alike (same phone, address, or a similar name) — you can merge any that are the same agency after applying.');
 
   const root = document.getElementById('modal-root');
   root.innerHTML = '<div class="modal-backdrop"><div class="modal modal-wide">'+
     '<h3>Import CSV</h3>'+
-    '<div class="addr" style="margin-bottom:10px;">The CSV has <b>'+plan.csvCount+'</b> agencies. They\u2019re compared with your <b>'+mineCount+'</b> by name (ignoring capitalization, punctuation, and endings like LLC) and only your own list is changed. Nothing happens until you apply.</div>'+
+    '<div class="addr" style="margin-bottom:10px;">The CSV has <b>'+plan.csvCount+'</b> agencies. They\u2019re compared with your <b>'+mineCount+'</b> by name and street address and only your own list is changed. Nothing happens until you apply.</div>'+
     '<div class="row" style="margin-bottom:10px;gap:6px;">'+
       '<span class="stamp visited-virtual">'+changed.length+' updated</span>'+
       '<span class="stamp visited-phone">'+plan.adds.length+' added</span>'+
       '<span class="stamp pending">'+plan.removes.length+' not in CSV</span>'+
     '</div>'+
-    (plan.removes.length ? '<label class="reconcile-pair" style="border-top:none;"><input type="checkbox" id="reconcile-remove-missing" checked>'+
+    (plan.removes.length ? '<label class="reconcile-pair" style="border-top:none;"><input type="checkbox" id="reconcile-remove-missing">'+
       '<div><b>Remove the '+plan.removes.length+' agenc'+(plan.removes.length===1?'y':'ies')+' listed below that aren\u2019t in this CSV</b>'+
-      '<div class="addr">Uncheck to keep them — handy when this file is only a partial list. Removing an agency also removes its visit history and route stops.'+
+      '<div class="addr">Leave unchecked for partial imports. Removing an agency also removes its visit history and route stops.'+
       (bigRemoval ? ' <b style="color:var(--pending);">This would remove '+plan.removes.length+' of your '+mineCount+' agencies — make sure this CSV is your complete list.</b>' : '')+'</div></div></label>' : '')+
     section('Already in the system under someone else', plan.foreign.length, true, foreignHtml)+
     section('Possible same agency — verify', plan.pairs.length, true, pairsHtml)+
@@ -1479,9 +1626,9 @@ function applyReconcilePlan(){
   const linked = checked('.reconcile-pair-check');
   const claimed = checked('.reconcile-foreign-check');
   const removeBox = document.getElementById('reconcile-remove-missing');
-  const doRemove = removeBox ? removeBox.checked : true;
+  const doRemove = !!removeBox?.checked;
 
-  lastReconcileSnapshot = JSON.stringify({ agencies: state.agencies, visits: state.visits, routes: state.routes });
+  lastReconcileSnapshot = JSON.stringify({ field:fieldStore(), agencies: state.agencies, visits: state.visits, routes: state.routes });
 
   const removeIds = new Set(plan.removes.map(a => a.id));
   const skipAdd = new Set();
@@ -1543,6 +1690,7 @@ function applyReconcilePlan(){
 function undoLastReconcile(){
   if(!lastReconcileSnapshot) return;
   const snap = JSON.parse(lastReconcileSnapshot);
+  if(snap.field){fw.store=snap.field;storeField()}
   state.agencies = snap.agencies; state.visits = snap.visits; state.routes = snap.routes;
   state.driveTimeCache = {};
   lastReconcileSnapshot = null;
@@ -1983,7 +2131,7 @@ async function optimizeRouteOrder(routeId){
   }
 
   const indices = agencies.map((a,i)=>i);
-  const timed = r.stops.map((s,i)=>({i, time:s.time})).filter(x=>x.time);
+  const timed = r.stops.map((s,i)=>({i, time:s.time})).filter(x=>x.time&&(!r.stops[x.i].autoTime||r.stops[x.i].confirmed));
   let orderIdx;
   if(timed.length >= 1){
     const fixedIdx = timed.sort((a,b)=>a.time.localeCompare(b.time)).map(x=>x.i);
@@ -2011,39 +2159,21 @@ function render(){
   const app = document.getElementById('app');
   if(!state.loaded){ app.innerHTML = '<div style="padding:60px 0;text-align:center;color:var(--muted)">Loading manifest…</div>'; return; }
   if(!currentRep()){ app.innerHTML = renderRepGate(); attachGlobalListeners(); return; }
-  app.classList.toggle('wide-tab', ['map','agencies','routes'].includes(state.tab) && state.editingRouteId === null);
+  fieldStore();
+  app.classList.toggle('wide-tab', ['map','agencies','routes','today'].includes(state.tab) && state.editingRouteId === null);
+  const routeDraft=state.editingRouteId && by('route-name') && by('route-name').dataset.route===state.editingRouteId
+    ? ['route-name','route-day','route-date'].map(id=>[id,by(id).value]) : null;
   app.innerHTML = '<header class="masthead">'+renderTopbar()+renderTabs()+
     '<div class="brand-strip" aria-hidden="true"><span style="background:var(--lightblue);"></span><span style="background:#fff;"></span><span style="background:var(--brand-accent);"></span><span style="background:var(--cream);"></span><span style="background:var(--navy);"></span></div></header>'+
-    '<main class="page-body">'+renderStaleBanner()+renderBody()+'</main>';
+    '<main class="page-body">'+(state.tab==='today'||state.tab==='settings'||state.tab==='dashboard'?'':renderStaleBanner())+renderBody()+'</main>';
+  if(routeDraft)routeDraft.forEach(([key,val])=>{if(by(key))by(key).value=val});
   attachGlobalListeners();
 }
 
 function renderStaleBanner(){
-  const stale = staleAgencies();
-  if(stale.length === 0) return '';
-  const days = state.settings.staleDays || 30;
-  let html = '<div class="stale-banner">'+
-    '<div class="row-between" data-action="toggle-stale-banner" style="cursor:pointer;">'+
-      '<div class="row" style="gap:8px;">'+
-        '<span class="dot pending"></span>'+
-        '<b>'+stale.length+' agenc'+(stale.length===1?'y':'ies')+'</b>&nbsp;overdue for a visit (no contact in '+days+'+ days)'+
-      '</div>'+
-      '<button class="ghost sm" data-action="toggle-stale-banner">'+(state.staleBannerOpen?'Hide':'Show')+'</button>'+
-    '</div>';
-  if(state.staleBannerOpen){
-    html += '<ul class="stale-list">';
-    stale.slice(0,25).forEach(a => {
-      const lv = lastVisit(a.id);
-      html += '<li><span>'+escapeHtml(a.name)+'</span>'+
-        '<span class="addr">'+(lv ? 'last visited '+new Date(lv.date).toLocaleDateString() : 'never visited')+'</span>'+
-        '<button class="ghost sm" data-action="mark-visited" data-id="'+a.id+'">Log visit</button>'+
-      '</li>';
-    });
-    if(stale.length > 25) html += '<li class="addr">+ '+(stale.length-25)+' more — see the Agencies tab.</li>';
-    html += '</ul>';
-  }
-  html += '</div>';
-  return html;
+  const count=myAgencies().filter(a=>needsVisit(a.id)).length;
+  if(!count)return '';
+  return '<div class="stale-banner"><div class="row-between"><div class="row"><span class="dot pending"></span><b>'+count+'</b> '+(count===1?'office':'offices')+' due for an in-person visit</div>'+fieldButton('tile','View all','due','ghost sm')+'</div></div>';
 }
 
 function renderRepGate(){
@@ -2091,6 +2221,7 @@ function renderRepGate(){
 
 // Small inline icons keep the interface usable without an icon library.
 const uiPaths = {
+  today:'M5 5h14q2 0 2 2v12q0 2-2 2H5q-2 0-2-2V7q0-2 2-2M7 3v4m10-4v4M3 10h18M8 15l3 3 5-5',
   agencies:'M3 21V8h6v13m0-17h9v17H9V4Zm9 6h3v11H3m3-9v1m0 3v1m6-9h3m-3 4h3m-3 4h3',
   routes:'M3 17a3 3 0 1 0 6 0 3 3 0 1 0-6 0Zm12-10a3 3 0 1 0 6 0 3 3 0 1 0-6 0Zm0 0H7a2.5 2.5 0 0 0 0 5h10a2.5 2.5 0 0 1 0 5H9',
   map:'M3 5l6-2 6 3 6-2v15l-6 2-6-3-6 2V5Zm6-2v15m6-12v15',
@@ -2139,6 +2270,7 @@ function renderTopbar(){
 
 function renderTabs(){
   const tabs = [
+    {id:'today',label:'Today',count:null},
     {id:'agencies', label:'Agencies', count: state.agencyViewScope==='all' ? state.agencies.length : myAgencies().length},
     {id:'routes', label:'Routes', count: state.routes.filter(r=>r.ownerId===state.currentRepId).length},
     {id:'map', label:'Map', count: null},
@@ -2154,11 +2286,12 @@ function renderTabs(){
 
 function renderBody(){
   if(state.editingRouteId !== null) return renderRouteEditor();
+  if(state.tab === 'today') return showDayUI();
   if(state.tab === 'agencies') return renderAgenciesTab();
   if(state.tab === 'routes') return renderRoutesTab();
   if(state.tab === 'map') return renderMapTab();
-  if(state.tab === 'dashboard') return renderDashboardTab();
-  if(state.tab === 'settings') return renderSettingsTab();
+  if(state.tab === 'dashboard') return coverageView();
+  if(state.tab === 'settings') return settingsField()+renderSettingsTab();
   return '';
 }
 
@@ -2265,20 +2398,21 @@ function renderAgenciesListView(){
   const q = state.agencySearch.trim().toLowerCase();
   const scope = state.agencyViewScope;
   const base = scope === 'all' ? state.agencies : myAgencies();
-  const list = base.filter(a =>
+  const list = base.filter(a=>matchesField(a,fw.filter)).filter(a =>
     !q || a.name.toLowerCase().includes(q) || a.address.toLowerCase().includes(q) || (a.principal||'').toLowerCase().includes(q)
   ).sort((a,b)=>a.name.localeCompare(b.name));
 
   let html = '<div class="agency-tools">'+
-        '<div class="search-wrap">'+uiIcon('search')+'<input aria-label="Search agencies by name, address, or principal" class="search-input" type="text" id="agency-search" placeholder="Search agencies by name, address, or principal" value="'+escapeHtml(state.agencySearch)+'"></div>'+
+        fieldFilterHTML()+'<div class="search-wrap">'+uiIcon('search')+'<input aria-label="Search agencies by name, address, or principal" class="search-input" type="text" id="agency-search" placeholder="Search agencies by name, address, or principal" value="'+escapeHtml(state.agencySearch)+'"></div>'+
         '<div class="scope-toggle">'+
           '<button class="'+(scope==='mine'?'active':'')+'" data-action="set-agency-scope" data-scope="mine">My agencies</button>'+
           '<button class="'+(scope==='all'?'active':'')+'" data-action="set-agency-scope" data-scope="all">All agencies</button>'+
       '</div></div>'+
-    '<div class="csv-guidance">CSV columns recognized: name / agency, address, principal / director, phone / telephone — any order, header names are flexible. <b>Import CSV</b> reconciles the file with your list instead of piling on copies: matching names are updated, new names added, and names missing from the file can be removed. You\u2019ll see a preview before anything changes.</div>';
+    '<details class="csv-guidance"><summary>CSV columns recognized</summary> name / agency, address, principal / director, phone / telephone — any order, header names are flexible. <b>Import CSV</b> reconciles the file with your list instead of piling on copies: matching offices are updated, new names added, and names missing from the file can be removed. You\u2019ll see a preview before anything changes.</details>';
   html += renderReconcileReport();
 
   if(list.length === 0){
+    if(fw.filter||q)return html+notice('No offices match. Clear the search or choose All offices.');
     html += '<div class="empty"><div class="empty-title">'+(scope==='all'?'No agencies on file yet':'No agencies in your list yet')+'</div>'+
       'Add one manually or import a CSV to get your list started.</div>';
     return html;
@@ -2292,17 +2426,19 @@ function renderAgenciesListView(){
     const owner = repById(a.ownerId);
     html += '<div class="agency-card">'+
       '<div class="agency-card-header">'+
-        '<div><div class="agency-name">'+escapeHtml(a.name)+'</div><a href="'+escapeHtml(agencyAddressMapsUrl(a.address))+'" class="addr map-link" data-action="open-agency-map" data-id="'+a.id+'">'+escapeHtml(a.address)+'</a></div>'+
+        '<div><div class="agency-name">'+(isMine?profileButton(a):escapeHtml(a.name))+'</div><a href="'+escapeHtml(agencyAddressMapsUrl(a.address))+'" class="addr map-link" data-action="open-agency-map" data-id="'+a.id+'">'+escapeHtml(a.address)+'</a></div>'+
         (scope==='all' ? '<span class="owner-chip">'+escapeHtml(owner?owner.name:'unclaimed')+'</span>' : '')+
       '</div>'+
       '<div class="agency-card-body">'+
+        (isMine?'<div class="fw-minor">'+h(priorityText(a))+'</div>':'')+
         (a.principal ? '<div class="addr"><b>Principal:</b> '+escapeHtml(a.principal)+'</div>' : '')+
         (a.phone ? '<div class="addr mono">'+escapeHtml(a.phone)+'</div>' : '')+
-        '<div style="margin-top:6px;">'+(lv ? '<span class="stamp '+vt.color+'"><span class="dot '+vt.color+'"></span>'+vt.label+' &middot; '+new Date(lv.date).toLocaleDateString()+'</span>' : '<span class="stamp pending"><span class="dot pending"></span>not yet visited</span>')+'</div>'+
+        '<div style="margin-top:6px;">'+(lv ? '<span class="stamp '+vt.color+'"><span class="dot '+vt.color+'"></span>'+vt.label+' &middot; '+localDay(lv.date).toLocaleDateString()+'</span>' : '<span class="stamp pending"><span class="dot pending"></span>not yet visited</span>')+'</div>'+
       '</div>'+
       '<div class="agency-card-footer">'+
         (isMine ?
           ('<button class="primary sm" data-action="mark-visited" data-id="'+a.id+'">'+uiIcon('add')+'Log visit</button>'+
+           fieldButton('profile','Profile',a.id,'ghost sm')+
            '<button class="ghost sm" data-action="edit-agency" data-id="'+a.id+'">Edit</button>'+
            '<button class="ghost sm" data-action="delete-agency" data-id="'+a.id+'">Delete</button>')
           : '<span class="addr">view only</span>')+
@@ -2482,7 +2618,7 @@ function renderRouteCard(r){
       '<div><div class="route-title">'+escapeHtml(r.name)+(r.completed?' <span class="stamp '+routeCompletionSummary(r).color+'">Completed'+routeCompletionSummary(r).label+'</span>':'')+'</div>'+
       '<div class="addr">'+stopAgencies.length+' stop'+(stopAgencies.length===1?'':'s')+(r.date ? ' · '+new Date(r.date+'T00:00:00').toLocaleDateString() : '')+'</div></div>'+
       '<div class="row">'+
-        '<span class="day-chip">'+escapeHtml(r.day)+'</span>'+
+        '<span class="day-chip">'+escapeHtml(r.date?weekdayNameForDateStr(r.date):r.day)+'</span>'+
         '<button class="ghost sm" data-action="toggle-route-completed" data-id="'+r.id+'">'+(r.completed?'Reopen':'Mark completed')+'</button>'+
         '<button class="ghost sm" data-action="edit-route" data-id="'+r.id+'">Edit</button>'+
         '<button class="ghost sm" data-action="duplicate-route" data-id="'+r.id+'">Duplicate</button>'+
@@ -2490,6 +2626,7 @@ function renderRouteCard(r){
       '</div>'+
     '</div>';
 
+  html+=dayPlanHTML(r);
   if(stopAgencies.length){
     html += '<ul class="stop-list">';
     html += renderHomeLegRow(r, 'start');
@@ -2513,7 +2650,7 @@ function renderRouteCard(r){
           STOP_VISIT_TYPES.map(t=>'<option value="'+t.id+'" '+(s.visitType===t.id?'selected':'')+'>'+t.label+'</option>').join('')+
         '</select>'+
         (r.date ? '<input type="date" class="mono move-date-input" title="Move to a different date" data-action="move-stop-to-date" data-route-id="'+r.id+'" data-index="'+s.index+'">' : '')+
-        '<button class="ghost sm" data-action="mark-visited" data-id="'+a.id+'">Log</button>'+
+        (r.completed?'':durationControl(r,r.stops[s.index],s.index))+stopButtons(a,r,s.index)+
       '</li>';
       if(i < stopAgencies.length-1){
         html += '<li class="drive-seg">'+renderDriveSegment(dt, i)+'</li>';
@@ -2549,7 +2686,9 @@ function renderRouteCard(r){
 
 function formatTime(hhmm){
   const opt = TIME_OPTIONS.find(t => t.value === hhmm);
-  return opt ? opt.label : hhmm;
+  if(opt)return opt.label;
+  if(!hhmm)return '';
+  const [hr,min]=hhmm.split(':');return (Number(hr)%12||12)+':'+min+(Number(hr)<12?' AM':' PM');
 }
 
 function toDateStr(date){
@@ -2610,13 +2749,14 @@ function renderRouteEditor(){
 
   html += '<div class="card">'+
     '<div class="row" style="margin-bottom:14px;">'+
-      '<div class="field" style="flex:2;min-width:200px;"><label>Route name</label><input type="text" id="route-name" value="'+escapeHtml(r.name)+'"></div>'+
-      '<div class="field"><label>Day of week</label><select id="route-day">'+WEEKDAYS.map(d=>'<option value="'+d+'" '+(d===r.day?'selected':'')+'>'+d+'</option>').join('')+'</select></div>'+
+      '<div class="field" style="flex:2;min-width:200px;"><label>Route name</label><input type="text" id="route-name" data-route="'+h(r.id)+'" value="'+escapeHtml(r.name)+'"></div>'+
+      '<div class="field"><label>Day of week</label><select id="route-day">'+WEEKDAYS.map(d=>'<option value="'+d+'" '+(d===(r.date?weekdayNameForDateStr(r.date):r.day)?'selected':'')+'>'+d+'</option>').join('')+'</select></div>'+
       '<div class="field"><label>Specific date (optional)</label><input type="date" id="route-date" value="'+(r.date||'')+'"></div>'+
     '</div>'+
     '<button class="primary" data-action="save-route-meta">Save details</button>'+
   '</div>';
 
+  html+=dayPlanHTML(r);
   html += '<div class="row-between" style="align-items:flex-start;gap:20px;flex-wrap:wrap;">';
 
   // stop order
@@ -2640,8 +2780,10 @@ function renderRouteEditor(){
         '<span class="drag-handle">::</span>'+
         '<span class="stop-num">'+(i+1)+'.</span>'+
         '<div class="stop-body"><div class="stop-name">'+escapeHtml(a.name)+'</div><div class="stop-addr">'+escapeHtml(a.address)+'</div></div>'+
+        durationControl(r,stop,i)+(stop.skipped?tag('Missed','late')+fieldButton('nearby','Fill slot',r.id,'sm','data-index="'+i+'"'):'')+
         '<select class="mono" style="font-size:12px;padding:5px 6px;" data-action="set-stop-time" data-index="'+i+'" title="Scheduled meeting time">'+
           '<option value="">No time set</option>'+
+          (stop.time&&!TIME_OPTIONS.some(t=>t.value===stop.time)?'<option selected value="'+stop.time+'">'+formatTime(stop.time)+'</option>':'')+
           TIME_OPTIONS.map(t=>'<option value="'+t.value+'" '+(stop.time===t.value?'selected':'')+'>'+t.label+'</option>').join('')+
         '</select>'+
         '<label class="confirm-check" title="Appointment confirmed">'+
@@ -2760,7 +2902,7 @@ function renderSettingsTab(){
 
   html += '<div class="card">'+
     '<h3 style="font-size:15px;margin-bottom:8px;">Overdue visit alerts</h3>'+
-    '<div class="addr" style="margin-bottom:12px;">Shown as a banner at the top of every tab when agencies haven\u2019t been visited recently.</div>'+
+    '<div class="addr" style="margin-bottom:12px;">Shown as a banner on the agency, route and map pages. The default interval applies to in-person visits unless overridden in an office plan.</div>'+
     '<div class="field" style="max-width:220px;"><label>Alert after this many days</label>'+
       '<input type="text" inputmode="numeric" id="stale-days-input" value="'+(state.settings.staleDays||30)+'"></div>'+
     '<button class="primary" style="margin-top:10px;" data-action="save-stale-days">Save</button>'+
@@ -2793,7 +2935,7 @@ function renderSettingsTab(){
 
   html += '<div class="card">'+
     '<h3 style="font-size:14px;margin-bottom:8px;">How this works</h3>'+
-    '<div class="addr" style="line-height:1.6;">Every change is saved instantly on this device, then mirrored to your Google Sheet. Open the same web app URL on another device and it will pull the same data. If you lose signal, changes stay saved on this device — hit "Sync now" once you\u2019re back online to push anything that didn\u2019t make it through.</div>'+
+    '<div class="addr" style="line-height:1.6;">Agency records, visit dates and types, routes and shared settings save on this device and sync to your connected Google Sheet. Field notes and plans stay on this device. Open the same web app URL on another device and it will pull the same data. If you lose signal, changes stay saved on this device — hit "Sync now" once you\u2019re back online to push anything that didn\u2019t make it through.</div>'+
   '</div>';
 
   html += '<div class="card">'+
@@ -2814,11 +2956,11 @@ function renderSettingsTab(){
 // ---- Map tab ----
 function renderMapTab(){
   const scope = state.mapViewScope;
-  const list = (scope === 'all' ? state.agencies : myAgencies()).filter(a => a.address);
+  const list = (scope === 'all' ? state.agencies : myAgencies()).filter(a => a.address&&matchesField(a,fw.mapFilter));
   const building = state.mapBuildMode;
 
   let html = '<div class="row-between" style="margin-bottom:10px;">'+
-    '<div class="map-search-wrap">'+
+    fieldFilterHTML(true)+'<div class="map-search-wrap">'+
       uiIcon('search')+
       '<input type="text" id="map-search-input" aria-label="Search agencies by name or principal…" class="search-input" placeholder="Search agencies by name or principal…" autocomplete="off">'+
       '<div id="map-search-results" class="map-search-results" style="display:none;"></div>'+
@@ -2840,6 +2982,7 @@ function renderMapTab(){
   '</div>';
 
   if(list.length === 0){
+    if(fw.mapFilter)return html+notice('No offices match this filter. Choose All offices to restore the map.');
     html += '<div class="empty"><div class="empty-title">Nothing to map yet</div>Add an agency with an address first.</div>';
     return html;
   }
@@ -2855,7 +2998,7 @@ function renderMapTab(){
     '</div>'+
     '<div class="row map-legend" style="margin-top:10px;gap:16px;">'+
       '<span class="addr"><span class="dot" style="display:inline-block;background:'+ROUTE_ASSIGNED_COLOR+';"></span> on an open route</span>'+
-      '<span class="addr"><span class="dot visited-in-person" style="display:inline-block;"></span> visited in '+state.dashboardYear+'</span>'+
+      '<span class="addr"><span class="dot visited-in-person" style="display:inline-block;"></span> visited in person in '+state.dashboardYear+'</span>'+
       '<span class="addr"><span class="dot pending" style="display:inline-block;"></span> not yet visited</span>'+
       (building ? '<span class="addr"><span style="display:inline-block;width:9px;height:9px;border-radius:50%;border:2.5px solid var(--brand-accent);"></span> selected</span>' : '')+
     '</div>';
@@ -3000,6 +3143,10 @@ function moveStopBetweenRoutes(sourceRouteId, sourceIndex, targetRouteId, target
   if(!sourceRoute || !targetRoute) return;
   if(sourceRoute === targetRoute && sourceIndex === targetIndex) return;
   const moved = sourceRoute.stops[sourceIndex];
+  if(targetRoute.completed||sourceRoute.completed)return showToast('Reopen a completed route before moving stops.');
+  if(sourceRoute!==targetRoute&&moved?.visitId)return showToast('A logged visit stays on the original route.');
+  if(sourceRoute!==targetRoute&&targetRoute.stops.some(x=>x.agencyId===moved?.agencyId))return showToast('Already on this route.');
+  if(moved&&sourceRoute.date!==targetRoute.date)moved.confirmed=false;
   if(!moved) return;
   sourceRoute.stops.splice(sourceIndex, 1);
   let insertAt = targetIndex;
@@ -3036,7 +3183,7 @@ function moveStopToDate(sourceRouteId, sourceIndex, dateStr){
   const sourceRoute = state.routes.find(r => r.id === sourceRouteId);
   if(!sourceRoute || !dateStr) return;
   if(sourceRoute.date === dateStr){ showToast('Already on that date'); return; }
-  let targetRoute = state.routes.find(r => r.ownerId === state.currentRepId && r.date === dateStr);
+  let targetRoute = state.routes.find(r => r.ownerId === state.currentRepId && !r.completed && r.date === dateStr);
   if(!targetRoute){
     targetRoute = { id: uid(), name:'New route', day: weekdayNameForDateStr(dateStr), date: dateStr, stops:[], ownerId: state.currentRepId };
     state.routes.push(targetRoute);
@@ -3068,7 +3215,7 @@ function updateRouteBuilderPanel(){
 // coordinates, and updates the status line. Shared by both map backends.
 async function resolveMapAgencies(statusEl){
   const scope = state.mapViewScope;
-  const list = (scope === 'all' ? state.agencies : myAgencies()).filter(a => a.address);
+  const list = (scope === 'all' ? state.agencies : myAgencies()).filter(a => a.address&&matchesField(a,fw.mapFilter));
   const missing = list.filter(a => a.lat == null && a.lon == null && !a.geocodeFailed);
 
   if(missing.length){
@@ -3098,7 +3245,8 @@ function markerPopupHtml(a){
   const phoneLink = a.phone ? '<a href="tel:'+escapeHtml(a.phone.replace(/[^\d+]/g,''))+'">'+escapeHtml(a.phone)+'</a>' : '—';
   return '<div style="font-family:\'Space Grotesk\',sans-serif;font-weight:600;font-size:13.5px;margin-bottom:2px;">'+escapeHtml(a.name)+'</div>'+
     '<div style="font-family:\'Public Sans\',sans-serif;font-size:12.5px;color:#3E4C55;line-height:1.5;">'+
-    escapeHtml(a.address)+'<br>'+phoneLink+'</div>';
+    escapeHtml(a.address)+'<br>'+phoneLink+'</div>'+
+    (myOffice(a.id)?'<div class="fw-pin"><div class="addr">'+h(priorityText(a))+'</div>'+fieldButton('profile','Profile',a.id)+' '+fieldButton('log','Log visit',a.id,'primary sm')+'</div>':'');
 }
 
 // Shared 24x24 pin shapes, used by both map backends so shape/color
@@ -3127,7 +3275,7 @@ const MARKER_SHAPE_OPTIONS = [
 
 const ROUTE_ASSIGNED_COLOR = '#FFC800';
 function hasOpenRouteAssignment(agencyId){
-  return state.routes.some(r => !r.completed && r.stops.some(s => s.agencyId === agencyId));
+  return state.routes.some(r => !r.completed && r.stops.some(s => s.agencyId === agencyId&&!s.skipped));
 }
 function markerColorFor(agency){
   if(agency.markerColor) return agency.markerColor;
@@ -3159,7 +3307,7 @@ function mapSearchMatches(query){
   const q = query.trim().toLowerCase();
   if(!q) return [];
   const scope = state.mapViewScope;
-  const list = (scope === 'all' ? state.agencies : myAgencies());
+  const list = (scope === 'all' ? state.agencies : myAgencies()).filter(a=>matchesField(a,fw.mapFilter));
   return list.filter(a =>
     a.name.toLowerCase().includes(q) || (a.principal||'').toLowerCase().includes(q)
   ).slice(0, 8);
@@ -3282,7 +3430,7 @@ let mapInstance = null;
 let mapViewLoading = false;
 let markersByAgencyId = {};
 async function initMapView(){
-  if(mapViewLoading) return;
+  if(mapViewLoading){fw.mapQueued=true;return}
   mapViewLoading = true;
   try{
     const googleKey = state.settings.googleMapsApiKey;
@@ -3299,6 +3447,8 @@ async function initMapView(){
     }
   } finally {
     mapViewLoading = false;
+    if(fw.mapQueued){fw.mapQueued=false;if(state.tab==='map'&&by('agency-map'))initMapView()}
+    else if(fw.focus&&by('agency-map')){const id=fw.focus;fw.focus='';focusAgencyOnMap(id)}
   }
 }
 
@@ -3316,7 +3466,7 @@ async function initMapViewLeaflet(){
   }
 
   const located = await resolveMapAgencies(statusEl);
-  if(located === null) return;
+  if(located===null||mapEl!==by('agency-map'))return;
 
   try{ if(mapInstance){ mapInstance.remove(); mapInstance = null; } }catch(e){}
   state.mapProvider = 'leaflet';
@@ -3389,7 +3539,7 @@ async function initMapViewGoogle(apiKey){
   if(!window.google || !google.maps || !google.maps.Map) throw new Error('Google Maps script did not initialize');
 
   const located = await resolveMapAgencies(statusEl);
-  if(located === null) return;
+  if(located===null||mapEl!==by('agency-map'))return;
 
   state.mapProvider = 'google';
   googleMapInstance = new google.maps.Map(mapEl, {
@@ -3473,19 +3623,19 @@ function renderDashboardTab(){
         '<circle cx="50" cy="50" r="44" fill="none" stroke="#FFFFFF38" stroke-width="8"/>'+
         '<circle cx="50" cy="50" r="44" fill="none" stroke="var(--lime)" stroke-width="8" stroke-linecap="'+(s.pct?'round':'butt')+'" pathLength="100" stroke-dasharray="'+s.pct+' 100" transform="rotate(-90 50 50)"/>'+
       '</svg>'+s.pct+'%</div>'+
-      '<div><div class="label">Agencies visited</div><div class="addr">'+s.visitedCount+' of '+s.total+' agencies reached in '+year+'</div></div>'+
+      '<div><div class="label">Visited in person</div><div class="addr">'+s.visitedCount+' of '+s.total+' offices visited in '+year+'</div></div>'+
     '</div>'+
     VISIT_TYPES.map(t=>'<div class="metric"><span class="metric-icon">'+uiIcon(t.id)+'</span><div class="label">'+(t.id==='phone'?'Phone':t.label)+'</div><div class="value">'+s.byType[t.id]+'</div><div class="addr">visits logged</div></div>').join('')+
   '</div>';
 
   // month breakdown
   const monthCounts = new Array(12).fill(0);
-  state.visits.filter(v => new Date(v.date).getFullYear() === year).forEach(v => {
-    monthCounts[new Date(v.date).getMonth()]++;
+  ownVisits().filter(v => localDay(v.date).getFullYear() === year).forEach(v => {
+    monthCounts[localDay(v.date).getMonth()]++;
   });
   const maxM = Math.max(1, ...monthCounts);
   html += '<div class="card">'+
-    '<div class="row-between"><h2 class="dashboard-title">'+uiIcon('dashboard')+'Visits by month</h2>'+yearPicker+'</div>'+
+    '<div class="row-between"><h2 class="dashboard-title">'+uiIcon('dashboard')+'All contacts by month</h2>'+yearPicker+'</div>'+
     '<div class="month-bars">'+
       monthCounts.map((c,i) => {
         const h = Math.round((c/maxM)*100);
@@ -3498,13 +3648,13 @@ function renderDashboardTab(){
 
   // not yet visited
   const notVisited = myAgencies().filter(a => !s.visitedIds.has(a.id)).sort((a,b)=>a.name.localeCompare(b.name));
-  html += '<section class="card coverage-list"><h2 class="dashboard-title">Not yet visited in '+year+' ('+notVisited.length+')</h2>';
+  html += '<section class="card coverage-list"><h2 class="dashboard-title">Not yet visited in person in '+year+' ('+notVisited.length+')</h2>';
   if(notVisited.length === 0){
-    html += '<div class="banner">Every agency on file has been reached in '+year+'.</div>';
+    html += '<div class="banner">Every office has been visited in person in '+year+'.</div>';
   } else {
     html += '<div class="table-scroll"><table><thead><tr><th>Agency</th><th>Principal</th><th>Phone</th><th></th></tr></thead><tbody>';
     notVisited.forEach(a => {
-      html += '<tr><td><div class="agency-name">'+escapeHtml(a.name)+'</div><div class="addr">'+escapeHtml(a.address)+'</div></td>'+
+      html += '<tr><td><div class="agency-name">'+profileButton(a)+'</div><div class="addr">'+escapeHtml(a.address)+'</div></td>'+
         '<td>'+escapeHtml(a.principal||'—')+'</td><td class="mono">'+escapeHtml(a.phone||'—')+'</td>'+
         '<td><button class="sm" data-action="mark-visited" data-id="'+a.id+'">'+uiIcon('add')+'Log visit</button></td></tr>';
     });
@@ -3551,56 +3701,7 @@ function openAgencyModal(agencyId){
   document.getElementById('f-name').focus();
 }
 
-function openRouteCompletionModal(routeId){
-  const r = state.routes.find(x => x.id === routeId);
-  if(!r) return;
-  const stops = r.stops.map((s,i) => ({ agency: agencyById(s.agencyId), visitType: s.visitType || 'in-person', index:i })).filter(x => x.agency);
-  const dateLabel = r.date ? new Date(r.date+'T00:00:00').toLocaleDateString() : 'today';
-  const root = document.getElementById('modal-root');
-  root.innerHTML = '<div class="modal-backdrop">'+
-    '<div class="modal">'+
-      '<h3>Mark "'+escapeHtml(r.name)+'" completed</h3>'+
-      '<div class="addr" style="margin-bottom:12px;">This logs a visit for each agency below, dated '+dateLabel+' — counted toward this year\u2019s coverage. Double-check how each one was conducted before saving.</div>'+
-      '<div class="route-complete-list">'+
-        stops.map(s =>
-          '<div class="route-complete-row">'+
-            '<div class="stop-name">'+escapeHtml(s.agency.name)+'</div>'+
-            '<select class="mono" data-index="'+s.index+'">'+
-              STOP_VISIT_TYPES.map(t=>'<option value="'+t.id+'" '+(s.visitType===t.id?'selected':'')+'>'+t.label+'</option>').join('')+
-            '</select>'+
-          '</div>'
-        ).join('')+
-      '</div>'+
-      (stops.length === 0 ? '<div class="addr">No stops on this route.</div>' : '')+
-      '<div class="modal-actions">'+
-        '<button data-action="close-modal">Cancel</button>'+
-        '<button class="primary" data-action="confirm-route-completed" data-id="'+routeId+'">Mark completed</button>'+
-      '</div>'+
-    '</div>'+
-  '</div>';
-}
-
-function openVisitModal(agencyId){
-  const a = agencyById(agencyId);
-  if(!a) return;
-  const today = new Date().toISOString().slice(0,10);
-  const root = document.getElementById('modal-root');
-  root.innerHTML = '<div class="modal-backdrop">'+
-    '<div class="modal">'+
-      '<h3>Log visit — '+escapeHtml(a.name)+'</h3>'+
-      '<div class="field"><label>Date</label><input type="date" id="v-date" value="'+today+'"></div>'+
-      '<div class="field"><label>Visit type</label><select id="v-type">'+
-        VISIT_TYPES.map(t=>'<option value="'+t.id+'">'+t.label+'</option>').join('')+
-      '</select></div>'+
-      '<div class="section-label" style="margin-top:0;">Recent visits to this agency</div>'+
-      renderVisitHistory(a.id)+
-      '<div class="modal-actions">'+
-        '<button data-action="close-modal">Cancel</button>'+
-        '<button class="primary" data-action="save-visit" data-id="'+a.id+'">Log visit</button>'+
-      '</div>'+
-    '</div>'+
-  '</div>';
-}
+function openVisitModal(id){const a=myOffice(id);if(a)logModal(a)}
 let pendingConfirmYes = null;
 function showConfirmModal(message, onYes, confirmLabel, dangerous){
   pendingConfirmYes = onYes;
@@ -3617,19 +3718,6 @@ function showConfirmModal(message, onYes, confirmLabel, dangerous){
       '</div>'+
     '</div>'+
   '</div>';
-}
-
-function renderVisitHistory(agencyId){
-  const vs = state.visits.filter(v=>v.agencyId===agencyId).sort((a,b)=>new Date(b.date)-new Date(a.date)).slice(0,5);
-  if(vs.length===0) return '<div class="addr">No visits logged yet.</div>';
-  return vs.map(v => {
-    const t = VISIT_TYPES.find(x=>x.id===v.type);
-    return '<div class="row-between" style="padding:4px 0;">'+
-      '<span class="stamp '+t.color+'"><span class="dot '+t.color+'"></span>'+t.label+'</span>'+
-      '<span class="addr">'+new Date(v.date).toLocaleDateString()+'</span>'+
-      '<button class="ghost sm" data-action="delete-visit" data-id="'+v.id+'" data-agency="'+agencyId+'">Remove</button>'+
-    '</div>';
-  }).join('');
 }
 
 // ---------- actions ----------
@@ -3650,7 +3738,9 @@ function attachGlobalListeners(){
 }
 
 function onGlobalChange(e){
+  if(fwChange(e))return;
   const t = e.target;
+  if(t.id==='route-date'&&t.value&&by('route-day'))by('route-day').value=weekdayNameForDateStr(t.value);
   if(t.id === 'dash-year'){ state.dashboardYear = parseInt(t.value,10); render(); }
   if(t.dataset && t.dataset.action === 'add-agency-to-route'){
     if(t.value) addAgencyToRoute(t.dataset.routeId, t.value);
@@ -3691,7 +3781,7 @@ function onGlobalChange(e){
   if(t.dataset && t.dataset.action === 'set-stop-time'){
     const r = state.routes.find(x=>x.id===state.editingRouteId);
     const i = parseInt(t.dataset.index,10);
-    if(r && r.stops[i]){ r.stops[i].time = t.value; saveRoutes(); render(); }
+    if(r && r.stops[i]){ r.stops[i].time = t.value; r.stops[i].autoTime=false; saveRoutes(); render(); }
     return;
   }
   if(t.id === 'route-agency-search'){
@@ -3744,7 +3834,8 @@ function onGlobalClick(e){
   }
   else if(action === 'rep-gate-new'){ state.repGateStep = 'new'; render(); }
   else if(action === 'rep-gate-back'){ state.repGateStep = 'pick'; state.repGateSelectedId = null; render(); }
-  else if(action === 'rep-gate-open'){ state.currentRepId = null; state.repGateStep = 'pick'; render(); }
+  else if(action === 'rep-gate-open'){ state.currentRepId = null; rememberRepId(null);state.repGateStep='pick';state.tab='today';state.editingRouteId=null;
+    state.mapSelectedIds=[];state.mapHighlightedRouteId=null;state.mapBuildMode=false;state.agencySearch='';state.reconcileReport=null;lastReconcileSnapshot=null;render(); }
   else if(action === 'create-rep'){
     const name = document.getElementById('rep-name-input').value.trim();
     const pin = document.getElementById('rep-pin-new-input').value.trim();
@@ -3768,7 +3859,11 @@ function onGlobalClick(e){
     render();
     showToast('Welcome, '+rep.name+'!');
   }
-  else if(action === 'set-tab'){ state.tab = btn.dataset.tab; state.editingRouteId = null; render(); }
+  else if(action === 'set-tab'){
+    if(btn.dataset.tab==='dashboard')fw.reportRange='year';
+    if(btn.dataset.tab==='today'){fw.agenda=0;fw.taskMode='open';fw.page=0}
+    goField(btn.dataset.tab);
+  }
   else if(action === 'close-modal'){ document.getElementById('modal-root').innerHTML=''; }
   else if(action === 'pick-csv'){ document.getElementById('csv-input').click(); }
   else if(action === 'find-duplicates'){ state.reconcileReport = { summary:null }; state.agencyViewMode = 'list'; render(); }
@@ -3793,7 +3888,7 @@ function onGlobalClick(e){
     }, 'Merge');
   }
   else if(action === 'new-agency'){ openAgencyModal(null); }
-  else if(action === 'set-agency-scope'){ state.agencyViewScope = btn.dataset.scope; render(); }
+  else if(action === 'set-agency-scope'){ state.agencyViewScope = btn.dataset.scope;if(state.agencyViewScope==='all')fw.filter='';render(); }
   else if(action === 'set-agency-view-mode'){ state.agencyViewMode = btn.dataset.mode; render(); }
   else if(action === 'rebuild-segments'){
     const val = parseInt(document.getElementById('segment-target-size').value, 10);
@@ -3817,7 +3912,7 @@ function onGlobalClick(e){
       showToast('Segment deleted');
     });
   }
-  else if(action === 'set-map-scope'){ state.mapViewScope = btn.dataset.scope; render(); }
+  else if(action === 'set-map-scope'){ state.mapViewScope = btn.dataset.scope; if(state.mapViewScope==='all')fw.mapFilter='';render(); }
   else if(action === 'highlight-map-route'){
     state.mapHighlightedRouteId = state.mapHighlightedRouteId === id ? null : id;
     render();
@@ -3836,7 +3931,7 @@ function onGlobalClick(e){
   }
   else if(action === 'retry-map-geocode'){
     const scope = state.mapViewScope;
-    const list = (scope === 'all' ? state.agencies : myAgencies()).filter(a => a.address);
+    const list = (scope === 'all' ? state.agencies : myAgencies()).filter(a => a.address&&matchesField(a,fw.mapFilter));
     list.forEach(a => { if(a.lat==null || a.lon==null) delete a.geocodeFailed; });
     initMapView();
   }
@@ -3945,23 +4040,6 @@ function onGlobalClick(e){
     showToast('Agency saved');
   }
   else if(action === 'mark-visited'){ openVisitModal(id); }
-  else if(action === 'save-visit'){
-    const date = document.getElementById('v-date').value;
-    const type = document.getElementById('v-type').value;
-    if(!date){ showToast('Pick a date'); return; }
-    state.visits.push({id:uid(), agencyId:id, date, type});
-    saveVisits();
-    document.getElementById('modal-root').innerHTML='';
-    render();
-    showToast('Visit logged');
-  }
-  else if(action === 'delete-visit'){
-    state.visits = state.visits.filter(v=>v.id!==id);
-    saveVisits();
-    render();
-    const agencyId = btn.dataset.agency;
-    if(agencyId) openVisitModal(agencyId);
-  }
   else if(action === 'new-route'){
     const r = {id:uid(), name:'New route', day:'Monday', date:'', stops:[], ownerId: state.currentRepId};
     state.routes.push(r);
@@ -4023,52 +4101,19 @@ function onGlobalClick(e){
     render();
   }
   else if(action === 'toggle-route-completed'){
-    const r = state.routes.find(x=>x.id===id);
-    if(!r) return;
+    const r=myRoute(id);
+    if(!r)return;
     if(r.completed){
-      if(r.completionVisitIds && r.completionVisitIds.length){
-        state.visits = state.visits.filter(v => !r.completionVisitIds.includes(v.id));
-        saveVisits();
-      }
-      r.completed = false;
-      r.completionType = null;
-      r.completionVisitIds = [];
-      saveRoutes();
-      render();
-      showToast('Route reopened — logged visits for it were removed');
-    } else if(r.stops.length === 0){
-      r.completed = true; saveRoutes(); render(); showToast('Route marked completed');
-    } else {
-      openRouteCompletionModal(id);
-    }
-  }
-  else if(action === 'confirm-route-completed'){
-    const r = state.routes.find(x=>x.id===id);
-    if(!r) return;
-    const visitDate = r.date || toDateStr(new Date());
-    const newVisitIds = [];
-    document.querySelectorAll('.route-complete-row select').forEach(sel => {
-      const i = parseInt(sel.dataset.index,10);
-      const stop = r.stops[i];
-      if(!stop) return;
-      stop.visitType = sel.value;
-      const v = { id: uid(), agencyId: stop.agencyId, date: visitDate, type: sel.value };
-      state.visits.push(v);
-      newVisitIds.push(v.id);
-    });
-    r.completed = true;
-    r.completionVisitIds = newVisitIds;
-    saveVisits();
-    saveRoutes();
-    document.getElementById('modal-root').innerHTML = '';
-    render();
-    showToast('Completed — logged '+newVisitIds.length+' visit'+(newVisitIds.length===1?'':'s')+' for '+new Date(visitDate+'T00:00:00').toLocaleDateString());
+      r.completed=false;saveRoutes();render();showToast('Route reopened · existing visits kept');
+    }else completeModal(r);
   }
   else if(action === 'edit-route'){ state.editingRouteId = id; render(); }
-  else if(action === 'close-route-editor'){ state.editingRouteId = null; render(); }
+  else if(action === 'close-route-editor'){ const route=myRoute(state.editingRouteId);
+    state.editingRouteId=null;
+    if(route?.date)openRouteDate(route.date);else render(); }
   else if(action === 'duplicate-route'){
     const r = state.routes.find(x=>x.id===id);
-    if(r){ state.routes.push({...r, id:uid(), name:r.name+' (copy)', date:'', completed:false, completionType:null, completionVisitIds:[], stops:r.stops.map(s=>({...s}))}); saveRoutes(); render(); showToast('Route duplicated'); }
+    if(r){ state.routes.push({...r, id:uid(), name:r.name+' (copy)', date:'', completed:false, completionType:null, completionVisitIds:[], stops:r.stops.map(s=>({agencyId:s.agencyId,time:s.time,minutes:s.minutes,visitType:s.visitType,autoTime:s.autoTime}))}); saveRoutes(); render(); showToast('Route duplicated'); }
   }
   else if(action === 'delete-route'){
     showConfirmModal('Delete this route?', function(){
@@ -4101,6 +4146,7 @@ function onGlobalClick(e){
     r.name = document.getElementById('route-name').value.trim() || 'Untitled route';
     r.day = document.getElementById('route-day').value;
     r.date = document.getElementById('route-date').value;
+    if(r.date)r.day = by('route-day').value = weekdayNameForDateStr(r.date);
     saveRoutes(); showToast('Route details saved'); render();
   }
   else if(action === 'toggle-stop-confirmed'){
@@ -4110,6 +4156,7 @@ function onGlobalClick(e){
   }
   else if(action === 'toggle-stop'){
     const r = state.routes.find(x=>x.id===state.editingRouteId);
+    delete state.driveTimeCache[r.id];
     if(btn.checked) r.stops.push({agencyId:id, time:''}); else r.stops = r.stops.filter(s=>s.agencyId!==id);
     saveRoutes(); render();
   }
@@ -4167,19 +4214,19 @@ function onGlobalClick(e){
   }
   else if(action === 'export-apple'){
     const r = state.routes.find(x=>x.id===id);
-    const addresses = r.stops.map(s=>agencyById(s.agencyId)).filter(Boolean).map(a=>a.address);
+    const addresses = r.stops.filter(s=>!s.skipped&&(s.visitType||'in-person')==='in-person').map(s=>agencyById(s.agencyId)).filter(Boolean).map(a=>a.address);
     if(addresses.length===0){ showToast('Add stops to this route first'); return; }
     openMapsUrl(appleMapsUrlMultiStop(addresses));
   }
   else if(action === 'export-google'){
     const r = state.routes.find(x=>x.id===id);
-    const addresses = r.stops.map(s=>agencyById(s.agencyId)).filter(Boolean).map(a=>a.address);
+    const addresses = r.stops.filter(s=>!s.skipped&&(s.visitType||'in-person')==='in-person').map(s=>agencyById(s.agencyId)).filter(Boolean).map(a=>a.address);
     if(addresses.length===0){ showToast('Add stops to this route first'); return; }
     openMapsUrl(googleMapsUrlMultiStop(addresses));
   }
   else if(action === 'copy-stops'){
     const r = state.routes.find(x=>x.id===id);
-    const stops = r.stops.map(s=>({ agency: agencyById(s.agencyId), time: s.time })).filter(x=>x.agency);
+    const stops = r.stops.filter(s=>!s.skipped).map(s=>({ agency: agencyById(s.agencyId), time: s.time })).filter(x=>x.agency);
     const text = stops.map((s,i)=>(i+1)+'. '+s.agency.name+(s.time?' ('+formatTime(s.time)+')':'')+' — '+s.agency.address).join('\\n');
     navigator.clipboard.writeText(text).then(()=>showToast('Stop list copied')).catch(()=>showToast('Could not copy — select and copy manually'));
   }
@@ -4205,6 +4252,730 @@ function setupDragReorder(){
     });
   });
 }
+
+
+// Field planning. Keep the new free-text material outside the shared Sheets payload.
+const fw = { rep:null, store:null, taskMode:'open', filter:'', mapFilter:'', focus:'', report:'', reportDate:'', reportRange:'year', page:0, agenda:0 };
+const needs = {
+  'Quote volume':'Ask which producers are quoting and where the process slows down. Agree on a weekly routine.',
+  'Closing & conversion':'Review how the team follows up on open quotes. Agree on a callback schedule.',
+  'Retention':'Walk through the renewal handoff and agree who contacts customers before renewal.',
+  'Underwriting quality':'Identify a recurring submission issue and practice the correct process together.',
+  'Product growth':'Identify a product the team wants to discuss more often and plan a coaching session.',
+  'Training':'Choose a topic, identify the producers who need it and agree on a training date.',
+  'New producers':'Identify the next onboarding milestone and schedule a walkthrough.',
+  'Engagement':'Ask what would make support useful. Agree on one next step and a contact preference.',
+  'Other':'Ask what support would make the biggest difference before the next visit.'
+};
+const topics=Object.keys(needs);
+const h=escapeHtml, by=id=>document.getElementById(id), textValue=id=>by(id)?.value.trim()||'';
+function todayKey(){return toDateStr(new Date())}
+function localDay(v){return new Date(String(v||'').slice(0,10)+'T12:00:00')}
+function dateShift(d,n){const t=localDay(d); t.setDate(t.getDate()+n); return toDateStr(t)}
+function dateLabel(d,y=false){return d?localDay(d).toLocaleDateString('en-US',{month:'short',day:'numeric',...(y?{year:'numeric'}:{})}):'Never'}
+function daysBetween(a,b){return Math.round((localDay(b)-localDay(a))/86400000)}
+function myOffice(id){const a=agencyById(id);return a&&a.ownerId===state.currentRepId?a:null}
+function myRoute(id){return state.routes.find(r=>r.id===id&&r.ownerId===state.currentRepId)}
+function officeVisits(id){return state.visits.filter(v=>v.agencyId===id && (!v.repId || v.repId===state.currentRepId)).slice().reverse().sort((a,b)=>b.date.localeCompare(a.date))}
+function lastInPerson(id){return officeVisits(id).find(v=>v.type==='in-person'&&v.date.slice(0,10)<=todayKey())}
+function ownVisits(){
+  const mine=new Set(myAgencies().map(a=>a.id));
+  return state.visits.filter(v=>mine.has(v.agencyId)&&(!v.repId||v.repId===state.currentRepId)&&v.date.slice(0,10)<=todayKey());
+}
+function dbKey(){return 'avp_field_v1_'+state.currentRepId}
+function fieldStore(){
+  if(fw.rep!==state.currentRepId || !fw.store){
+    Object.assign(fw,{rep:state.currentRepId,taskMode:'open',filter:'',mapFilter:'',focus:'',report:'',page:0,agenda:0});
+    let parsed=null;
+    try{parsed=JSON.parse(localStorage.getItem(dbKey()))}catch{}
+    fw.store=parsed&&parsed.version===1?parsed:{version:1,profiles:{},notes:{},tasks:[],prefs:{}};
+    fw.previous=JSON.stringify(fw.store);
+  }
+  return fw.store;
+}
+function storeField(){
+  const obj=fieldStore();
+  try{
+    const stored=localStorage.getItem(dbKey());
+    if(stored && stored!==fw.previous && JSON.stringify(JSON.parse(stored))!==fw.previous)throw Error('changed');
+    const payload=JSON.stringify(obj);
+    localStorage.setItem(dbKey(),payload); fw.previous=payload;
+    return true;
+  }catch(e){
+    fw.store=JSON.parse(fw.previous);
+    showToast(e.message==='changed'?'Another tab made changes. Reload before saving.':'Could not save field notes. Check browser storage.');
+    return false;
+  }
+}
+function profile(id){return fieldStore().profiles[id]||{}}
+function rec(v){return v&&fieldStore().notes[v.id]||{}}
+function tasks(id){return fieldStore().tasks.filter(t=>id?t.agencyId===id:myOffice(t.agencyId)).sort((a,b)=>a.due.localeCompare(b.due))}
+function outstanding(id){return tasks(id).filter(t=>!t.done)}
+function nextVisit(id){
+  const p=profile(id),last=lastInPerson(id);
+  return p.next|| (last ? dateShift(last.date,Number(p.interval||state.settings.staleDays||30)):'');
+}
+function needsVisit(id){const d=nextVisit(id);return !d||d<=todayKey()}
+function dueTasks(id){return outstanding(id).filter(t=>t.due<=todayKey())}
+function openBooking(id){return state.routes.filter(r=>r.ownerId===state.currentRepId&&!r.completed&&r.date>=todayKey()&&r.stops.some(s=>s.agencyId===id&&!s.skipped)).sort((a,b)=>a.date.localeCompare(b.date))[0]}
+function priorityText(a){
+  const p=profile(a.id),d=nextVisit(a.id),todo=outstanding(a.id)[0];
+  const out=[];
+  if(todo&&todo.due<=todayKey())out.push('Follow-up '+dateLabel(todo.due));
+  if(p.priority==='High')out.push('High priority');else if(p.priority==='Low')out.push('Low priority');
+  if(!d)out.push('No in-person visit');
+  else if(d<=todayKey())out.push('Visit due '+dateLabel(d));
+  if(p.need)out.push(p.need);
+  return out.join(' · ')||'Visit due '+dateLabel(d);
+}
+function priorityValue(a){
+  const t=outstanding(a.id)[0],p=profile(a.id);
+  return (t&&t.due<=todayKey()?8:0)+(p.priority==='High'?4:p.priority==='Low'?-0.5:0)+(needsVisit(a.id)?2:0)+(p.need?1:0);
+}
+function rankedOffices(){
+  return myAgencies().map(a=>({a,rank:priorityValue(a),d:outstanding(a.id)[0]?.due||nextVisit(a.id)}))
+    .sort((x,y)=>y.rank-x.rank||x.d.localeCompare(y.d)||x.a.name.localeCompare(y.a.name)).map(x=>x.a);
+}
+function labelType(type){return VISIT_TYPES.find(t=>t.id===type)?.label||'Visit'}
+function options(rows,selected){return rows.map(x=>{const [value,label]=Array.isArray(x)?x:[x,x];return `<option value="${h(value)}" ${String(value)===String(selected)?'selected':''}>${h(label)}</option>`}).join('')}
+function fieldButton(action,label,id='',cls='sm',extra=''){return `<button type="button" class="${cls}" data-field="${action}" data-id="${h(id)}" ${extra}>${h(label)}</button>`}
+function profileButton(a){return fieldButton('profile',a.name,a.id,'fw-link')}
+function inputField(label,id,value='',type='text',extra=''){return `<label class="fw-label">${h(label)}<input id="${id}" type="${type}" value="${h(value)}" ${extra}></label>`}
+function selectField(label,id,rows,selected){return `<label class="fw-label">${h(label)}<select id="${id}">${options(rows,selected)}</select></label>`}
+function area(label,id,value='',ph=''){return `<label class="fw-label">${h(label)}<textarea id="${id}" rows="2" maxlength="2400" placeholder="${h(ph)}">${h(value)}</textarea></label>`}
+function two(a,b){return `<div class="fw-two">${a}${b}</div>`}
+function notice(t,cls=''){return `<div class="fw-notice ${cls}">${h(t)}</div>`}
+function fieldModal(title,body,actions='',wide=false){
+  by('modal-root').innerHTML=`<div class="modal-backdrop fw-backdrop"><section role="dialog" aria-modal="true" aria-labelledby="fw-title" class="modal fw-modal ${wide?'modal-wide':''}">
+    <div class="fw-dialog-head"><h3 id="fw-title">${h(title)}</h3>${fieldButton('close','Close','','ghost sm')}</div>
+    ${body}<div role="alert" id="fw-error"></div>${actions?'<div class="modal-actions">'+actions+'</div>':''}</section></div>`;
+  by('modal-root').querySelector('button').focus({preventScroll:true});
+}
+function closeField(){by('modal-root').innerHTML=''}
+function err(msg){if(by('fw-error')){by('fw-error').textContent=msg;by('fw-error').scrollIntoView({block:'nearest'})}else showToast(msg)}
+function refreshField(msg){closeField();render();if(msg)showToast(msg)}
+function tag(text,tone=''){return `<span class="fw-tag ${tone}">${h(text)}</span>`}
+function dayTitle(d){return localDay(d).toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'})}
+const needChoices=[['','No open need'],...topics];
+const fieldFilters=[['','All offices'],['due','Due for an in-person visit'],['never','Never visited in person'],['follow','Open follow-ups'],['late','Follow-ups due now'],['high','High priority'],['free','Due and unscheduled'],['training','Training & onboarding'],['growth','Growth opportunities'],['need','Any open need'],...topics.map(n=>['topic-'+n,n])];
+function matchesField(a,filter){
+  if(!filter)return true;
+  if(!myOffice(a.id))return false;
+  const p=profile(a.id);
+  switch(filter){
+    case 'due':return needsVisit(a.id);
+    case 'never':return !lastInPerson(a.id);
+    case 'follow':return outstanding(a.id).length>0;
+    case 'late':return dueTasks(a.id).length>0;
+    case 'high':return p.priority==='High';
+    case 'free':return needsVisit(a.id)&&!openBooking(a.id);
+    case 'training':return ['Training','New producers'].includes(p.need);
+    case 'growth':return ['Quote volume','Closing & conversion','Product growth'].includes(p.need);
+    case 'need':return !!p.need;
+    default:return filter==='topic-'+p.need;
+  }
+}
+function fieldFilterHTML(map=false){
+  return `<select aria-label="${map?'Map':'Agency'} filter" class="fw-filter" id="${map?'fw-map-filter':'fw-directory-filter'}">${options(fieldFilters,map?fw.mapFilter:fw.filter)}</select>`;
+}
+function taskRow(t,compact=false){
+  const a=myOffice(t.agencyId),date=t.due,late=!t.done&&date<todayKey();
+  if(!a)return '';
+  return `<div class="fw-item fw-task">
+    <div class="fw-grow"><div class="fw-minor">${tag(t.done?'Done '+dateLabel(t.done):late?'Overdue · '+dateLabel(date):date===todayKey()?'Due today':dateLabel(date,true),t.done?'good':late?'late':'')} ${h(t.owner==='agency'?'Agency commitment':t.kind||'My follow-up')}</div>
+    <div class="fw-text">${h(t.text)}</div>${compact?'':profileButton(a)}</div>
+    <div class="fw-actions">${fieldButton('edit-task','Edit',t.id,'ghost sm')}${fieldButton('done',t.done?'Reopen':'Done',t.id,'sm')}</div></div>`
+}
+function newTask(a,text,due,owner='me',kind='Follow-up',v='',created=todayKey()){
+  const t={id:uid(),agencyId:a.id,owner,text,due,kind,visitId:v,created,updated:Date.now()};
+  fieldStore().tasks.unshift(t);return t;
+}
+function taskModal(t,id){
+  const a=myOffice(t?.agencyId||id);
+  if(!a&&!myAgencies().length)return showToast('Add an agency first');
+  fieldModal(t?'Edit follow-up':'Add follow-up',
+    (a?`<div class="fw-minor">${h(a.name)} · ${h(a.address)}</div>`:selectField('Office','ft-agency',[['','Select an office'],...myAgencies().sort((a,b)=>a.name.localeCompare(b.name)).map(a=>[a.id,a.name+' · '+a.address])],''))+
+    area('Next step','ft-text',t?.text,'What needs to happen?')+
+    two(selectField('Owner','ft-owner',[['me','Me'],['agency','Agency']],t?.owner),inputField('Due date','ft-date',t?.due||todayKey(),'date'))+
+    selectField('Type','ft-kind',['Follow-up','Call','Training','Reschedule','Check-in','Visit','Agency commitment'],t?.kind)+
+    notice('Follow-up details stay in this browser. Use only information approved for this device.'),
+    (t?fieldButton('delete-task','Delete',t.id,'danger sm'):'')+fieldButton('save-task','Save follow-up',t?.id||'','primary',`data-office="${h(a?.id)}"`));
+}
+function saveTask(btn,t){
+  const a=myOffice(btn.dataset.office||textValue('ft-agency')),next=textValue('ft-text'),due=textValue('ft-date');
+  if(!a||!next||!due)return err('Select an office, enter a next step and set a due date.');
+  const owner=textValue('ft-owner'),kind=textValue('ft-kind');
+  if(t)Object.assign(t,{text:next,due,owner,kind,updated:Date.now()});else newTask(a,next,due,owner,kind);
+  if(storeField()){if(state.tab==='today'){fw.taskMode='open';fw.page=0}refreshField('Follow-up saved')}
+}
+function profileModal(a){
+  if(!a)return;
+  const p=profile(a.id),last=lastInPerson(a.id),next=nextVisit(a.id),book=openBooking(a.id);
+  const list=officeVisits(a.id),todo=outstanding(a.id),up=todo[0];
+  const intro=[a.principal,a.phone,p.contact,p.preferred].filter(Boolean).map(h).join(' · ');
+  const cards=list.map(v=>{
+    const n=rec(v);
+    return `<div class="fw-history"><div class="row-between"><b>${dateLabel(v.date,true)} · ${labelType(v.type)}</b>
+      <div class="fw-actions">${fieldButton('edit-log','Edit',v.id,'sm ghost')}${fieldButton('recap','Summary',v.id)}</div></div>
+      ${n.need?tag(n.need):''} ${n.training?tag('Training delivered','good'):''}
+      ${n.notes?'<p>'+h(n.notes)+'</p>':''}${n.win?'<p><b>Progress</b> · '+h(n.win)+'</p>':''}${n.promise?'<p>Agency agreed to '+h(n.promise)+'</p>':''}
+      ${n.action?'<p>My next step · '+h(n.action)+'</p>':''}</div>`;
+  }).join('');
+  fieldModal(a.name,`<div class="fw-minor">${h(a.address)}<br>${intro}</div>
+    <div class="fw-actions">${fieldButton('log','Log visit',a.id,'primary sm')}${fieldButton('new-task','Add follow-up',a.id)}${fieldButton('plan','Edit plan',a.id)}${fieldButton('pin','Map',a.id)}</div>
+    <div class="fw-brief"><div class="fw-minor">Last in person · ${dateLabel(last?.date,true)} &nbsp; / &nbsp; Next due · ${next?dateLabel(next,true):'Now'}</div>
+    ${book?'<div>Scheduled · '+dateLabel(book.date,true)+' · '+h(book.name)+'</div>':''}
+    <div>${tag(p.priority||'Standard')} ${p.need?tag(p.need):''} ${tag((p.interval||state.settings.staleDays||30)+' days')}</div>
+    <strong>${h(p.goal||'No goal set')}</strong>
+    ${p.need?'<div class="fw-hint">'+h(needs[p.need])+'</div>':''}</div>
+    <div class="fw-subtitle">Open commitments (${todo.length})</div>
+    ${up?todo.map(t=>taskRow(t,true)).join(''):'<div class="addr">No open commitments.</div>'}
+    <div class="fw-subtitle">Visit history (${list.length})</div>${cards||'<div class="addr">No visits logged yet.</div>'}
+    <details><summary>Completed follow-ups</summary>${tasks(a.id).filter(t=>t.done).map(t=>taskRow(t,true)).join('')||'<div class="addr">None yet.</div>'}</details>`,'',true);
+}
+function planModal(a){
+  const p=profile(a.id);
+  fieldModal('Office plan · '+a.name,area('Business goal','fp-goal',p.goal,'Agree on a specific outcome for the next review.')+
+    two(selectField('Priority','fp-priority',['Standard','High','Low'],p.priority),selectField('Current need','fp-need',needChoices,p.need))+
+    two(inputField('Decision-makers','fp-contact',p.contact),inputField('Preferred meeting times','fp-pref',p.preferred))+
+    two(inputField('In-person interval in days','fp-days',p.interval||'','number',`min="1" max="730" placeholder="Default · ${state.settings.staleDays||30}"`),inputField('Next in-person date override','fp-next',p.next,'date'))+
+    notice('The override clears after an in-person visit. Plans stay in this browser. Avoid confidential or customer information.'),
+    fieldButton('profile','Back',a.id)+fieldButton('save-plan','Save plan',a.id,'primary'),true);
+}
+function savePlan(a){
+  const d=Number(textValue('fp-days'));
+  if(textValue('fp-days')&&(!Number.isInteger(d)||d<1||d>730))return err('Choose 1 to 730 days or leave the interval blank.');
+  fieldStore().profiles[a.id]={goal:textValue('fp-goal'),priority:textValue('fp-priority'),need:textValue('fp-need'),contact:textValue('fp-contact'),preferred:textValue('fp-pref'),interval:d,next:textValue('fp-next'),updated:Date.now()};
+  if(storeField()){render();profileModal(a)}
+}
+
+
+
+function logModal(a,r=null,index=-1,v=null){
+  if(!a)return;
+  const p=profile(a.id),n=rec(v),stop=r?.stops[index],date=v?.date?.slice(0,10)||(r?.date&&r.date<=todayKey()?r.date:todayKey());
+  const active=outstanding(a.id).filter(t=>t.visitId!==v?.id);
+  const need=n.need??p.need??'';
+  const owned=tasks(a.id).filter(t=>v&&t.visitId===v.id);
+  const previous=officeVisits(a.id).find(x=>rec(x).notes&&x.id!==v?.id);
+  fieldModal((v?'Edit visit':'Log visit')+' · '+a.name,
+    `<div class="fw-minor">${h(a.address)}${r?' · '+h(r.name):''}</div>`+
+    (p.goal||previous?`<div class="fw-brief">${p.goal?'<b>Goal</b> '+h(p.goal):''}${previous?'<div class="fw-hint">Last discussion · '+h(rec(previous).notes)+'</div>':''}</div>`:'')+
+    two(inputField('Date','v-date',date,'date','max="'+todayKey()+'"'),selectField('Visit type','v-type',VISIT_TYPES.map(t=>[t.id,t.label]),v?.type||stop?.visitType||'in-person'))+
+    two(selectField('Agency need','v-need',needChoices,need),`<label class="fw-check"><input id="v-training" type="checkbox" ${n.training?'checked':''}> Training delivered</label>`)+
+    `<div id="v-hint" class="fw-hint" ${need?'':'hidden'}>${h(needs[need])}</div>`+
+    area('Discussion notes','v-notes',n.notes,'What did you learn?')+
+    '<details class="fw-outcome" '+(n.win?'open':'')+'><summary>Goal progress or accomplishment</summary>'+area('Result to include in reports','v-win',n.win,'Optional · e.g. two producers completed onboarding')+'</details>'+
+    two(area('Agency commitment','v-promise',n.promise,'What will they do?'),area('My next step','v-action',n.action,'What did you promise?'))+
+    two(inputField('Review agency commitment','v-review',owned.find(t=>t.owner==='agency')?.due||n.review||dateShift(todayKey(),14),'date'),inputField('My follow-up due','v-due',owned.find(t=>t.owner==='me')?.due||n.due||dateShift(todayKey(),1),'date'))+
+    `<div class="addr">Each filled commitment creates a follow-up. The selected need updates the office plan.</div>`+
+    (active.length?`<details><summary>Close previous commitments (${active.length})</summary>${active.map(t=>`<label class="fw-check"><input type="checkbox" name="fw-closed" value="${h(t.id)}">${h(t.text)} · ${dateLabel(t.due)}</label>`).join('')}</details>`:'')+
+    (owned.length?notice('Clearing a commitment here keeps its existing task. Manage tasks in the office profile.'):'')+
+    notice('Notes, goals and follow-ups stay in this browser. Existing visit dates and types use your usual sync. Avoid confidential or customer information.'),
+    (v?fieldButton('remove-log','Remove',v.id,'danger sm'):'')+fieldButton('save-log',v?'Save changes':'Log visit',a.id,'primary',`data-visit="${h(v?.id)}" data-route="${h(r?.id)}" data-index="${index}"`),true);
+}
+function finishTask(t,done=true){t.done=done?todayKey():'';t.updated=Date.now()}
+function saveLog(btn,a){
+  const date=textValue('v-date'),type=textValue('v-type'),d=btn.dataset;
+  if(!date||date>todayKey())return err('Select today or a past visit date.');
+  const n={notes:textValue('v-notes'),win:textValue('v-win'),need:textValue('v-need'),action:textValue('v-action'),promise:textValue('v-promise'),due:textValue('v-due'),review:textValue('v-review'),training:by('v-training').checked,updated:Date.now()};
+  if((n.action&&!n.due)||(n.promise&&!n.review))return err('Choose a due date for each commitment.');
+  const r=myRoute(d.route),stop=r?.stops[+d.index];
+  const v=d.visit?state.visits.find(x=>x.id===d.visit&&x.agencyId===a.id):{id:uid(),agencyId:a.id,repId:state.currentRepId};
+  if(!v||d.route&&(!r||stop?.agencyId!==a.id))return err('The route or visit changed. Reopen this form.');
+  const match=officeVisits(a.id).find(x=>x.id!==v.id&&x.date.slice(0,10)===date&&x.type===type);
+  if(match&&d.ack!==date+type){
+    d.ack=date+type;
+    by('fw-error').innerHTML='An entry already exists for this office, day and type. '+fieldButton('edit-log','Edit existing visit',match.id)+' or press save again to log a separate contact.';
+    return;
+  }
+  const db=fieldStore(),p=profile(a.id);
+  db.notes[v.id]=n;
+  const recent=!officeVisits(a.id).some(x=>x.id!==v.id&&x.date.slice(0,10)>date);
+  db.profiles[a.id]={...p,...(recent?{need:n.need}:{}),...(type==='in-person'&&(!d.visit||v.type!==type)&&date>=todayKey()?{next:''}:{}),updated:Date.now()};
+  for(const box of document.querySelectorAll('input[name="fw-closed"]:checked')){
+    const t=outstanding(a.id).find(t=>t.id===box.value);
+    if(t)finishTask(t);
+  }
+  for(const [owner,text,due] of [['me',n.action,n.due],['agency',n.promise,n.review]]){
+    if(!text)continue;
+    const t=tasks(a.id).find(x=>x.visitId===v.id&&x.owner===owner);
+    if(t)Object.assign(t,{text,due,updated:Date.now()});
+    else newTask(a,text,due,owner,owner==='me'?(['Training','New producers'].includes(n.need)?'Training':'Follow-up'):'Agency commitment',v.id,date);
+  }
+  if(!storeField())return;
+  Object.assign(v,{date,type});
+  if(!d.visit)state.visits.push(v);
+  if(stop){v.routeId=r.id;stop.visitId=v.id;stop.visitType=type;delete stop.skipped;saveRoutes()}
+  saveVisits();render();recapModal(v,true);
+}
+function summaryText(v){
+  const a=agencyById(v.agencyId),n=rec(v);
+  return [a.name+' · '+dateLabel(v.date,true)+' · '+labelType(v.type),n.need?'Focus — '+n.need:'',n.notes,n.win?'Progress — '+n.win:'',n.training?'Training delivered.':'',n.promise?'Agency commitment — '+n.promise+' (review '+dateLabel(n.review,true)+')':'',n.action?'My next step — '+n.action+' (due '+dateLabel(n.due,true)+')':''].filter(Boolean).join('\n');
+}
+function recapModal(v,saved=false){
+  fieldModal(saved?'Visit saved':'Visit summary',
+    `<textarea readonly class="fw-copy" rows="7" id="fw-copy" aria-label="Visit summary">${h(summaryText(v))}</textarea>`+
+    `<div class="fw-minor">${tasks(v.agencyId).filter(t=>t.visitId===v.id&&!t.done).length} open follow-ups from this visit · Ready to copy into Salesforce</div>`,
+    fieldButton('profile','Office profile',v.agencyId)+fieldButton('copy','Copy summary','','primary'));
+}
+function existingStop(r,s){
+  if(s.skipped)return null;
+  const records=officeVisits(s.agencyId);
+  return records.find(v=>v.id===s.visitId)||
+    records.find(v=>v.routeId===r.id||r.completionVisitIds?.includes(v.id))||
+    records.find(v=>v.date.slice(0,10)===(r.date||todayKey())&&!v.routeId&&v.type===(s.visitType||'in-person'))||null;
+}
+function completeModal(r){
+  if(!r)return;
+  const date=r.date||todayKey();
+  if(date>todayKey())return showToast('Future routes can be completed on the visit date.');
+  const rows=r.stops.map((s,i)=>{
+    const a=agencyById(s.agencyId);
+    if(!a||!myOffice(a.id))return '';
+    const prior=existingStop(r,s);
+    const choices=prior?[['use','Already logged']]:[...VISIT_TYPES.map(t=>[t.id,t.label]),['skip','Missed'],['retry','Reschedule']];
+    return `<div class="route-complete-row"><div class="stop-name">${h(a.name)}<div class="addr">${h(a.address)}${prior?' · '+labelType(prior.type)+' logged':''}</div></div>
+      <select aria-label="Outcome for ${h(a.name)}" data-index="${i}">${options(choices,prior?'use':s.skipped?'skip':s.visitType||'in-person')}</select></div>`;
+  }).join('');
+  fieldModal('Complete · '+r.name,notice(dateLabel(date,true)+' · Review each stop. Already logged visits are kept. Other reps’ stops are excluded. Missed stops do not count. Reschedule adds a reminder for tomorrow.')+
+    '<div class="route-complete-list">'+rows+'</div>',fieldButton('complete','Mark completed',r.id,'primary'),true);
+}
+function completeRoute(r){
+  if(!r||r.completed)return;
+  const date=r.date||todayKey();
+  if(date>todayKey())return err('Choose a past or current route.');
+  const add=[],changes=[];
+  for(const sel of document.querySelectorAll('.route-complete-row select')){
+    const s=r.stops[Number(sel.dataset.index)],a=agencyById(s.agencyId);
+    if(!a||!myOffice(a.id))continue;
+    const prev=existingStop(r,s),type=sel.value;
+    if(type==='skip'||type==='retry'){
+      if(type==='retry'&&myOffice(a.id)&&!outstanding(a.id).some(t=>t.kind==='Reschedule'))newTask(a,'Set a new appointment',dateShift(todayKey(),1),'me','Reschedule');
+      changes.push(()=>{s.skipped=true;delete s.visitId});continue;
+    }
+    const kind=type==='use'?prev?.type:type;
+    if(!kind)return err('Reopen this form to review updated visits.');
+    const old=prev||officeVisits(a.id).find(v=>v.date.slice(0,10)===date&&v.type===kind);
+    const v=old||add.find(x=>x.agencyId===a.id&&x.type===kind)||{id:uid(),agencyId:a.id,date,type:kind,routeId:r.id,repId:state.currentRepId};
+    if(!old&&!add.includes(v))add.push(v);
+    changes.push(()=>{delete s.skipped;s.visitId=v.id;s.visitType=v.type});
+    if(myOffice(a.id)&&kind==='in-person'&&profile(a.id).next&&date>=profile(a.id).next)Object.assign(profile(a.id),{next:'',updated:Date.now()});
+  }
+  if(!storeField())return;
+  changes.forEach(f=>f());state.visits.push(...add);
+  r.completed=true;r.completionVisitIds=add.map(v=>v.id);
+  if(add.length)saveVisits();
+  saveRoutes();
+  refreshField('Completed · '+add.length+' new visit'+(add.length===1?'':'s')+' logged');
+}
+function skippedModal(a,r,i){
+  fieldModal('Reschedule · '+a.name,area('Next step','skip-next','Call to rebook the missed appointment')+inputField('Reminder date','skip-due',dateShift(todayKey(),1),'date')+
+    notice('The stop will be marked missed. You can fill its time slot with another office.'),
+    fieldButton('skip-save','Create reminder',r.id,'primary',`data-index="${i}"`));
+}
+function skipStop(r,i){
+  const s=r.stops[i],a=myOffice(s.agencyId);
+  if(!a||!textValue('skip-next')||!textValue('skip-due'))return err('Enter the follow-up and date.');
+  newTask(a,textValue('skip-next'),textValue('skip-due'),'me','Reschedule');
+  if(!storeField())return;
+  s.skipped=true;s.confirmed=false;delete state.driveTimeCache[r.id];saveRoutes();render();replacementModal(r,i);
+}
+function directMiles(a,b){
+  if(![a.lat,a.lon,b.lat,b.lon].every(x=>x!==null&&x!==''&&Number.isFinite(Number(x))))return Infinity;
+  const rad=Math.PI/180,x=Math.sin((a.lat-b.lat)*rad/2),y=Math.sin((a.lon-b.lon)*rad/2);
+  return 7918*Math.asin(Math.min(1,Math.sqrt(x*x+Math.cos(a.lat*rad)*Math.cos(b.lat*rad)*y*y)));
+}
+function replacementModal(r,i){
+  const s=r.stops[i],a=agencyById(s.agencyId);
+  const rows=rankedOffices().filter(b=>!r.stops.some(x=>x.agencyId===b.id)&&!openBooking(b.id))
+    .map(b=>({b,m:directMiles(a,b),rank:priorityValue(b)}))
+    .sort((x,y)=>(x.m<15?0:1)-(y.m<15?0:1)||Number(!x.rank)-Number(!y.rank)||x.m-y.m||y.rank-x.rank)
+    .slice(0,6);
+  fieldModal('Fill the opening',notice('The missed visit does not count toward coverage. Distances are straight-line estimates from '+a.name+'. Check availability and drive times before confirming.')+
+    (rows.map(({b,m})=>`<div class="fw-item"><div class="fw-grow"><b>${h(b.name)}</b><div class="addr">${h(b.address)} · ${isFinite(m)?m.toFixed(1)+' mi':'Distance unknown'}</div><div class="addr">${h(priorityText(b))}</div></div>${fieldButton('replace','Use this slot',r.id,'sm',`data-index="${i}" data-office="${h(b.id)}"`)}</div>`).join('')||'<p>No unscheduled offices available.</p>'),
+    fieldButton('close','Leave slot open'));
+}
+
+
+
+const defaultFieldDay={start:'09:00',end:'16:00',duration:45,buffer:10,drive:20,lunch:'12:00',breakMin:30};
+function preferences(){return {...defaultFieldDay,...fieldStore().prefs}}
+function minute(t){return Number(t.slice(0,2))*60+Number(t.slice(3,5))}
+function clock(n){return String(Math.floor(n/60)%24).padStart(2,'0')+':'+String(n%60).padStart(2,'0')}
+function clockLabel(n){return formatTime(clock(n))+(n>=1440?' +1 day':'')}
+function dayPlan(r){
+  const p=preferences(),start=minute(p.start),end=minute(p.end),lunch=minute(p.lunch),back=lunch+p.breakMin;
+  let cursor=start,lastPhysical=null,fallback=0,travel=0,admin=0,meetings=0,warnings=[],slots=[];
+  const dt=state.driveTimeCache[r.id],timed=r.stops.some(s=>s.time&&!s.autoTime);
+  r.stops.forEach((s,i)=>{
+    if(s.skipped){slots.push(null);return}
+    const physical=(s.visitType||'in-person')==='in-person';
+    let drive=0;
+    if(physical&&lastPhysical!==null){
+      const real=i===lastPhysical+1?dt?.segments?.[lastPhysical]?.minutes:null;
+      if(real==null)fallback++;
+      drive=real??p.drive;
+    }
+    if(physical)lastPhysical=i;
+    const dur=Number(s.minutes)||p.duration;
+    const fixed=s.time&&(!s.autoTime||s.confirmed||s.visitId);
+    const advance=(from,length)=>p.breakMin&&from<back&&from+length>lunch?back+length:from+length;
+    const arrival=advance(cursor,drive);
+    let earliest=arrival;
+    if(p.breakMin&&earliest<back&&earliest+dur>lunch)earliest=back;
+    const planned=fixed?minute(s.time):earliest;
+    if(planned<arrival)warnings.push('Stop '+(i+1)+' needs '+(arrival-planned)+' more minutes before its appointment.');
+    if(p.breakMin&&planned<back&&planned+dur>lunch)warnings.push('Stop '+(i+1)+' overlaps lunch.');
+    
+    const finish=Math.max(planned,earliest)+dur;
+    cursor=advance(finish,p.buffer);
+    slots.push({start:planned,end:planned+dur,finish,drive,dur,fixed:!!fixed});
+    travel+=drive;meetings+=dur;admin+=p.buffer;
+  });
+  if(cursor>end)warnings.push('Over the field day by '+(cursor-end)+' min.');
+  if(r.date&&markersCovering(r.date).length)warnings.push('This date is marked as a day off the road.');
+  if(r.date)for(const other of state.routes){
+    if(other.id===r.id||other.ownerId!==state.currentRepId||other.date!==r.date||other.completed)continue;
+    if(other.stops.some(s=>s.time&&!s.skipped&&slots.some(slot=>slot&&minute(s.time)<slot.end+p.buffer&&minute(s.time)+(s.minutes||p.duration)+p.buffer>slot.start)))warnings.push('Time conflict with '+other.name+'.');
+    else if(other.stops.some(s=>!s.time&&!s.skipped))warnings.push('Check unassigned times on '+other.name+'.');
+  }
+  return {p,start,end,cursor,fallback,travel,meetings,admin,warnings,slots,timed};
+}
+function dayPlanHTML(r){
+  if(r.completed||!r.stops.length)return '';
+  const plan=dayPlan(r),{p,cursor,fallback,travel,meetings,admin,warnings,slots}=plan;
+  const count=slots.filter(x=>x&&!x.fixed).length;
+  if(!slots.some(Boolean))return '';
+  return `<div class="fw-day"><div class="row-between"><div><b>${formatTime(p.start)} – ${formatTime(p.end)}</b>
+    <div class="fw-finish">${warnings.length?'Projected finish':'Finish'} · ${clockLabel(cursor)}</div></div>
+    ${count?fieldButton('schedule','Auto-schedule',r.id,'primary sm'):''}</div>
+    <div class="addr">${meetings} min in meetings · ${travel} min driving · ${admin} min admin${p.breakMin?' · '+p.breakMin+' min lunch at '+formatTime(p.lunch):''}</div>
+    <div class="addr">First to last stop, including notes. ${fallback?fallback+' drive leg'+(fallback===1?'':'s')+' at '+p.drive+' min each until estimated. ':''}${count?'Manual and confirmed times stay fixed.':''}</div>
+    ${warnings.map(w=>notice(w,'fw-danger')).join('')}
+    <details><summary>Review proposed times</summary>${slots.map((s,i)=>s?`<div class="fw-line"><span>${h(agencyById(r.stops[i].agencyId)?.name)}</span><b>${clockLabel(s.start)} – ${clockLabel(s.end)}</b></div>`:'').join('')}</details>
+  </div>`;
+}
+function applySchedule(r){
+  if(!r||r.completed)return;
+  const plan=dayPlan(r);
+  if(plan.warnings.length){showToast('Review the time conflicts before scheduling.');return}
+  plan.slots.forEach((slot,i)=>{if(slot&&!slot.fixed){r.stops[i].time=clock(slot.start);r.stops[i].autoTime=true}});
+  saveRoutes();render();showToast('Schedule saved · review appointment times');
+}
+function durationControl(r,s,i){
+  return `<select class="fw-duration" aria-label="Meeting length for ${h(agencyById(s.agencyId)?.name)}" data-duration="${h(r.id)}" data-index="${i}">${options([['','Default · '+preferences().duration+' min'],[30,'30 min'],[45,'45 min'],[60,'60 min']],s.minutes||'')}</select>`;
+}
+function stopButtons(a,r,i){
+  const s=r.stops[i],v=existingStop(r,s),extra=`data-index="${i}"`;
+  if(!myOffice(a.id))return '<span class="addr">View only</span>';
+  if(s.skipped)return tag('Missed','late')+(r.completed?'':fieldButton('nearby','Fill slot',r.id,'sm',extra));
+  if(v)return tag('Logged','good')+fieldButton('edit-log','Edit recap',v.id);
+  if(r.completed)return fieldButton('log','Log visit',a.id);
+  return fieldButton('stop-log','Log visit',r.id,'primary sm',extra)+fieldButton('skip','Reschedule',r.id,'sm ghost',extra);
+}
+function settingsField(){
+  const p=preferences();
+  return `<section class="card fw-settings"><h3>Field day</h3><p class="addr">Plan the time between your first appointment and final notes. Travel from and to your starting point is shown separately.</p>
+    <div class="fw-options">${inputField('First appointment','fs-start',p.start,'time')}${inputField('Finish by','fs-end',p.end,'time')}
+    ${selectField('Default meeting','fs-duration',[[30,'30 min'],[45,'45 min'],[60,'60 min']],p.duration)}
+    ${inputField('Admin after each stop (min)','fs-buffer',p.buffer,'number','min="0" max="120"')}
+    ${inputField('Drive fallback (min)','fs-drive',p.drive,'number','min="0" max="240"')}
+    ${inputField('Lunch starts','fs-lunch',p.lunch,'time')}${inputField('Lunch (min, 0 to skip)','fs-breakMin',p.breakMin,'number','min="0" max="180"')}</div>
+    ${fieldButton('prefs','Save field day','','primary sm')}</section>
+    <section class="card fw-settings"><h3>Field notes &amp; backup</h3>
+    <p class="addr">Office plans, notes, commitments and field day preferences stay in this browser for the selected rep. They are excluded from Google Sheets. Before changing devices or clearing browser data, export a copy and restore it under the same rep after your offices sync.</p>
+    <div class="fw-actions">${fieldButton('export','Export field notes')}${fieldButton('import','Import field notes')}<input type="file" id="fw-import" accept=".json,application/json" hidden></div>
+    ${notice('A backup contains readable notes. Use an approved location. It does not replace an agency, route or visit backup.')}</section>`;
+}
+function savePrefs(){
+  const p={};
+  for(const [key,value] of Object.entries(defaultFieldDay)){
+    const el=by('fs-'+key);
+    if(el.value===''||!el.reportValidity())return showToast('Fill out all field day settings');
+    p[key]=typeof value==='number'?Number(el.value):el.value;
+  }
+  if(p.end<=p.start||p.breakMin&&(p.lunch<p.start||minute(p.lunch)+p.breakMin>minute(p.end)))return showToast('Check your start, lunch and end times');
+  fieldStore().prefs=p;
+  if(storeField())refreshField('Field day saved');
+}
+
+
+
+function pageTitle(title,sub,actions){
+  return `<div class="fw-title row-between"><div><h1>${h(title)}</h1><div class="addr">${h(sub)}</div></div><div class="fw-actions">${actions}</div></div>`;
+}
+function cardTitle(title,action=''){return `<div class="fw-head row-between"><h2>${h(title)}</h2>${action}</div>`}
+function tile(k,label,n,caption,tone=''){
+  return `<button class="fw-tile ${tone}" data-field="tile" data-id="${k}"><span>${label}</span><strong>${n}</strong><small>${h(caption)}</small></button>`
+}
+function showDayUI(){
+  const today=todayKey(),mine=myAgencies(),d=dateShift(today,fw.agenda);
+  const current=state.routes.filter(r=>r.ownerId===state.currentRepId&&r.date===d);
+  const stops=rs=>rs.flatMap(r=>r.stops.map((s,i)=>({s,i,r,a:agencyById(s.agencyId)}))).filter(o=>o.a);
+  const agenda=stops(current).sort((x,y)=>(x.s.time||'99').localeCompare(y.s.time||'99'));
+  const visitsToday=stops(state.routes.filter(r=>r.ownerId===state.currentRepId&&r.date===today)).filter(x=>!x.s.skipped);
+  const nextWeek=stops(state.routes.filter(r=>r.ownerId===state.currentRepId&&!r.completed&&r.date>=today&&r.date<=dateShift(today,6))).filter(x=>!x.s.skipped&&!x.s.confirmed&&!existingStop(x.r,x.s)).sort((a,b)=>a.r.date.localeCompare(b.r.date));
+  const all=tasks(),todo=all.filter(t=>!t.done),late=todo.filter(t=>t.due<today),now=todo.filter(t=>t.due===today);
+  const due=mine.filter(a=>needsVisit(a.id)),free=due.filter(a=>!openBooking(a.id));
+  const modes=[['open','All open'],['late','Overdue'],['today','Due today'],['mine','My actions'],['agency','Agency commitments'],['training','Training'],['done','Completed']];
+  const visible=fw.taskMode==='done'?all.filter(t=>t.done).sort((a,b)=>b.done.localeCompare(a.done)):
+    ({open:todo,today:now,late,mine:todo.filter(t=>t.owner==='me'),agency:todo.filter(t=>t.owner==='agency'),training:todo.filter(t=>t.kind==='Training')})[fw.taskMode]||[];
+  const page=Math.max(0,Math.min(fw.page,Math.ceil(visible.length/8)-1));
+  const rows=visible.slice(page*8,page*8+8);
+  const head=pageTitle('Today',dayTitle(today)+' · '+mine.length+' offices',fieldButton('reports','Reports')+fieldButton('new-task','+ Follow-up','','primary'));
+  if(!mine.length)return head+`<section class="card fw-start"><h2>Build your territory</h2><p class="addr">Add an office or import your agency list. Your route, next steps and upcoming visits will appear here.</p><div class="fw-actions"><button class="primary" data-action="new-agency">Add agency</button>${fieldButton('directory','Agencies & CSV import')}</div></section>`;
+  const summary=`<div class="fw-tiles">
+    ${tile('agenda',"Today's stops",visitsToday.length,visitsToday.filter(x=>existingStop(x.r,x.s)).length+' logged','navy')}
+    ${tile('late','Overdue',late.length,'Open commitments',late.length?'red':'')}
+    ${tile('today','Due today',now.length,todo.length+' total open')}
+    ${tile('confirm','Unconfirmed',nextWeek.length,'Next 7 days')}
+    ${tile('due','Visits due',due.length,free.length+' unscheduled')}</div>`;
+  const focus=rankedOffices().filter(a=>priorityValue(a)>0&&!openBooking(a.id)).slice(0,5);
+  const nav=fieldButton('prior-day','‹','','sm','aria-label="Previous day"')+fieldButton('this-day','Today','','sm ghost')+fieldButton('next-day','›','','sm','aria-label="Next day"');
+  const schedule=`<section id="fw-agenda" class="card fw-panel">
+    ${cardTitle(fw.agenda?dateLabel(d,true):"Today's route",'<div class="fw-actions">'+nav+'</div>')}
+    ${markersCovering(d).map(m=>notice(dayMarkerType(m.type).label)).join('')}
+    ${current.filter(r=>!r.completed&&r.stops.length).map(r=>{const p=dayPlan(r);return `<div class="fw-line"><span>${h(r.name)}</span>${fieldButton('route',p.warnings.length?'Check schedule':'Finish · '+clockLabel(p.cursor),r.id,'sm')}</div>`}).join('')}
+    ${agenda.map(({s,r,i,a})=>{
+      const f=myOffice(a.id),p=f?profile(a.id):{},task=f?outstanding(a.id)[0]:null;
+      return `<div class="fw-appointment"><div class="fw-time">${h(s.time?formatTime(s.time):'Time open')}<small>${s.minutes||preferences().duration} min</small></div>
+      <div class="fw-grow">${f?profileButton(a):h(a.name)}<div class="addr">${h(a.address)}</div>
+      ${p.need||p.goal?'<div class="fw-reason">'+h([p.need,p.goal].filter(Boolean).join(' · '))+'</div>':''}
+      ${task?'<div class="addr">Next · '+h(task.text)+'</div>':''}
+      <div class="fw-actions">${!s.skipped&&!r.completed&&!existingStop(r,s)?fieldButton('confirm',s.confirmed?'✓ Confirmed':'Confirm',r.id,s.confirmed?'sm fw-confirmed':'sm',`data-index="${i}"`):''}${stopButtons(a,r,i)}</div></div></div>`
+    }).join('')||notice('No stops scheduled. Plan from the map or open this date on the calendar.')}
+    <div class="fw-actions fw-pad">${fieldButton('calendar','Open calendar',d)}${fieldButton('map','Open map','','primary sm')}</div>
+    </section>`;
+  const confirmations=`<details class="card fw-panel" id="fw-confirm"><summary>Awaiting confirmation · ${nextWeek.length}</summary>
+    ${nextWeek.map(({s,r,i,a})=>`<div class="fw-item"><div class="fw-grow"><b>${h(a.name)}</b><div class="addr">${dateLabel(r.date)} · ${s.time?formatTime(s.time):'Time open'} · ${h(a.phone)}</div></div>${fieldButton('confirm','Confirm',r.id,'sm',`data-index="${i}"`)}</div>`).join('')||notice('No appointments awaiting confirmation this week.')}</details>`;
+  const actions=`<section id="fw-queue" class="card fw-panel">${cardTitle('Follow-ups · '+visible.length,`<select aria-label="Filter follow-ups" id="ft-mode">${options(modes,fw.taskMode)}</select>`)}
+    ${rows.map(t=>taskRow(t)).join('')||notice(todo.length||fw.taskMode!=='open'?'No follow-ups in this view.':'Log a visit with a next step or add a follow-up.')}
+    ${visible.length>8?`<div class="fw-actions fw-pad">${fieldButton('page','Previous',page-1,'sm',!page?'disabled':'')}<span class="addr">${page+1} of ${Math.ceil(visible.length/8)}</span>${fieldButton('page','Next',page+1,'sm',(page+1)*8>=visible.length?'disabled':'')}</div>`:''}
+    <div class="fw-minor fw-pad">Saved in this browser · ${fieldButton('storage','Backup & transfer','','ghost sm')}${todo.length?fieldButton('ical','Calendar export','','ghost sm'):''}</div></section>`;
+  const priority=`<section class="card fw-panel">${cardTitle('Offices to consider',fieldButton('due-map','Map unscheduled'))}
+    <div class="addr">Unscheduled offices, ordered by due commitments, high priority, visit timing and open needs.</div>
+    ${focus.map(a=>`<div class="fw-item"><div class="fw-grow">${profileButton(a)}<div class="addr">${h(priorityText(a))}</div></div>${fieldButton('log','Log visit',a.id)}</div>`).join('')||notice('No additional priorities right now.')}
+    <div class="fw-pad">${fieldButton('directory','View all offices')}</div></section>`;
+  return head+summary+`<div class="fw-columns"><div>${schedule}${confirmations}</div><div>${actions}${priority}</div></div>`;
+}
+function reportsRange(day,kind){
+  const d=localDay(day),week=kind==='week';
+  const start=week?dateShift(day,-((d.getDay()+6)%7)):toDateStr(new Date(d.getFullYear(),Math.floor(d.getMonth()/3)*3,1));
+  const s=localDay(start),shift=n=>week?dateShift(start,7*n):toDateStr(new Date(s.getFullYear(),s.getMonth()+3*n,1));
+  return {start,end:dateShift(shift(1),-1),prev:shift(-1),next:shift(1),after:dateShift(shift(2),-1)};
+}
+function reportStats(start,end){
+  const within=d=>!!d&&d.slice(0,10)>=start&&d.slice(0,10)<=end,vs=ownVisits().filter(v=>within(v.date));
+  const field=vs.filter(v=>v.type==='in-person'),all=tasks(),logged=vs.map(rec),done=all.filter(t=>within(t.done));
+  const breakdown=topics.map(need=>[need,logged.filter(n=>n.need===need).length]).filter(x=>x[1]);
+  return {wins:vs.filter(v=>rec(v).win).map(v=>agencyById(v.agencyId).name+' — '+rec(v).win),count:vs.length,unique:new Set(vs.map(v=>v.agencyId)).size,field:field.length,inPerson:new Set(field.map(v=>v.agencyId)).size,virtual:vs.filter(v=>v.type==='virtual').length,phone:vs.filter(v=>v.type==='phone').length,
+    training:logged.filter(n=>n.training).length,agreed:logged.filter(n=>n.promise).length,done:done.length,open:all.filter(t=>!t.done&&t.due<=end).length,breakdown};
+}
+function reportsView(){
+  const day=fw.reportDate||todayKey(),kind=fw.reportRange,period=reportsRange(day,kind),{start,end,prev,next,after}=period;
+  const m=reportStats(start,end),last=reportStats(prev,dateShift(start,-1)),total=myAgencies().length;
+  const nextRoutes=state.routes.filter(r=>r.ownerId===state.currentRepId&&r.date>=next&&r.date<=after&&!r.completed);
+  const nextTasks=outstanding().filter(t=>t.due>=next&&t.due<=after);
+  const title=kind==='week'?'Weekly summary':'Quarterly summary',range=dateLabel(start,true)+' – '+dateLabel(end,true);
+  const trend=[['Contacts',m.count,last.count],['Unique offices reached',m.unique,last.unique],['Offices visited in person',m.inPerson,last.inPerson],['Training sessions',m.training,last.training],['Agency commitments',m.agreed,last.agreed],['Completed follow-ups',m.done,last.done]];
+  const focus=m.breakdown.map(([name,n])=>name+' ('+n+')').join(', ')||'None recorded';
+  const delta=m.inPerson-last.inPerson;
+  const pct=total?Math.round(m.inPerson/total*1000)/10:0;
+  const lines=[title+' · '+range,'Rep · '+currentRep().name,'',m.count+' contacts across '+m.unique+' offices. '+m.field+' in person, '+m.virtual+' virtual, '+m.phone+' by phone.',
+    m.inPerson+' of '+total+' offices visited in person ('+pct+'%). Previous period · '+last.inPerson+' offices.',
+    m.training+' training sessions delivered. '+m.agreed+' agency commitments recorded.',
+    'Discussion topics — '+focus+'.',
+    m.done+' follow-ups completed. '+m.open+' still open with due dates through '+dateLabel(end,true)+'.',
+    ...(m.wins.length?['','Accomplishments',...m.wins.map(w=>'• '+w),'']:[]),
+    'Next '+(kind==='week'?'week':'quarter')+' — '+nextRoutes.reduce((n,r)=>n+r.stops.filter(s=>!s.skipped).length,0)+' stops scheduled, '+nextTasks.length+' follow-ups due.'];
+  fw.report=lines.join('\n');
+  return `<section class="card fw-report">${cardTitle(title,`<div class="fw-actions">${fieldButton('period','‹',prev,'sm','aria-label="Previous period"')}<input id="fr-date" aria-label="Date in reporting period" type="date" value="${day}">${fieldButton('period','›',next,'sm','aria-label="Next period"')}${fieldButton('period','Current',todayKey(),'sm ghost')}</div>`)}
+    <div class="fw-period">${range}</div>
+    <div class="fw-brief"><strong>${m.inPerson} / ${total} offices visited in person · ${pct}%</strong><div>${delta>0?'+':''}${delta} offices vs previous ${kind==='week'?'week':'quarter'}</div></div>
+    <table><thead><tr><th>Activity</th><th>Selected</th><th>Previous</th></tr></thead><tbody>${trend.map(row=>`<tr><td>${row[0]}</td><td>${row[1]}</td><td>${row[2]}</td></tr>`).join('')}</tbody></table>
+    <div class="fw-subtitle">Summary for leadership</div>
+    <div class="addr">Review and edit before sharing. Only progress explicitly entered for reports is added to the activity totals.</div>
+    <textarea id="fw-copy" class="fw-copy" aria-label="Leadership summary" rows="10">${h(fw.report)}</textarea>
+    <div class="fw-actions">${fieldButton('copy','Copy report','','primary sm')}${fieldButton('report-download','Download text',start)}${fieldButton('print','Print')}</div>
+    <p class="addr">Uses your current territory and the notes on this device. Open items reflect their status today. The comparison uses the whole prior period, even when the selected period is still underway.</p></section>`;
+}
+function coverageView(){
+  return `<div class="row-between fw-view"><div class="scope-toggle">${[['year','Coverage'],['week','Weekly'],['quarter','Quarterly']].map(([k,label])=>fieldButton('report-kind',label,k,fw.reportRange===k?'active':'')).join('')}</div></div>`+
+   (fw.reportRange==='year'?renderDashboardTab():reportsView());
+}
+
+
+
+function downloadText(filename,content,type='text/plain'){
+  const link=document.createElement('a'),url=URL.createObjectURL(new Blob([content],{type:type+';charset=utf-8'}));
+  link.href=url;link.download=filename;document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),5000);
+}
+function validateBackup(obj){
+  if(!obj||obj.format!=='field-notes-1'||obj.rep!==state.currentRepId)throw Error('Choose a field notes backup for the current rep.');
+  const db=obj.db;
+  const isObj=x=>x&&typeof x==='object'&&!Array.isArray(x);
+  const safeID=x=>typeof x==='string'&&/^[A-Za-z0-9_-]{1,100}$/.test(x)&&!Object.hasOwn(Object.prototype,x);
+  const date=x=>typeof x==='string'&&/^\d{4}-\d\d-\d\d$/.test(x)&&toDateStr(localDay(x))===x;
+  const record=v=>isObj(v)&&Object.entries(v).every(([k,x])=>safeID(k)&&(['number','boolean'].includes(typeof x)||typeof x==='string'&&x.length<=10000))&&(!v.need||topics.includes(v.need));
+  if(!db||db.version!==1||!Array.isArray(db.tasks)||!isObj(db.notes)||!isObj(db.profiles)||!isObj(db.prefs))throw Error('Invalid field notes backup.');
+  for(const [id,v] of Object.entries({...db.profiles,...db.notes})){
+    if(!safeID(id)||!record(v)||v.next&&!date(v.next)||v.interval&&(!Number.isInteger(v.interval)||v.interval<1||v.interval>730))throw Error('Invalid office or note.');
+  }
+  if(!db.tasks.every(t=>record(t)&&safeID(t.id)&&safeID(t.agencyId)&&typeof t.text==='string'&&date(t.due)&&(!t.done||date(t.done))))throw Error('Invalid follow-up data.');
+  const prefs={...defaultFieldDay,...db.prefs};
+  if(!Object.entries(prefs).every(([k,v])=>Object.hasOwn(defaultFieldDay,k)&&(typeof defaultFieldDay[k]==='string'?typeof v==='string'&&/^([01]\d|2[0-3]):[0-5]\d$/.test(v):Number.isInteger(v)&&v>=0&&v<=240)))throw Error('Invalid scheduling settings.');
+  return db;
+}
+async function importBackup(file){
+  if(!file)return;
+  try{
+    const obj=JSON.parse(await file.text()),src=validateBackup(obj);
+    const missing=Object.keys(src.profiles).filter(id=>!myOffice(id)).length;
+    showConfirmModal(`Merge ${src.tasks.length} follow-ups, ${Object.keys(src.profiles).length} profiles and ${Object.keys(src.notes).length} notes? The most recently edited record wins. Imported field day settings replace this browser’s settings. ${missing} profiles have no matching office here.`,()=>{
+      if(state.currentRepId!==obj.rep)return;
+      const dst=fieldStore();
+      for(const k of ['profiles','notes'])for(const [id,v] of Object.entries(src[k])){
+        if(!dst[k][id]||(v.updated||0)>(dst[k][id].updated||0))dst[k][id]=v;
+      }
+      for(const t of src.tasks){
+        const old=dst.tasks.find(x=>x.id===t.id);
+        if(!old)dst.tasks.push(t);
+        else if(t.updated>old.updated)Object.assign(old,t);
+      }
+      dst.prefs=src.prefs;
+      if(storeField())refreshField('Field notes merged');
+    },'Merge',false);
+  }catch(e){showToast('Could not import. Check the file and selected rep.')}
+}
+function goField(tab){
+  state.editingRouteId=null;state.tab=tab;closeField();render();window.scrollTo(0,0);
+}
+function scrollFW(id){by(id)?.scrollIntoView({block:'start'})}
+function openRouteDate(d){
+  const day=localDay(d);state.calendarYear=day.getFullYear();state.calendarMonth=day.getMonth();state.calendarSelectedDate=d;goField('routes');
+}
+function openMapView(filter='',id=''){
+  fw.mapFilter=filter;fw.focus=id;state.mapViewScope='mine';state.mapHighlightedRouteId=null;state.mapLastView=null;
+  goField('map');
+}
+function fwChange(e){
+  const el=e.target,v=el.value;
+  if(el.dataset.duration){
+    const r=myRoute(el.dataset.duration),s=r?.stops[Number(el.dataset.index)];
+    if(s){s.minutes=Number(v);saveRoutes();render()}return true;
+  }
+  switch(el.id){
+    case 'v-need':by('v-hint').textContent=needs[v]||'';by('v-hint').hidden=!v;break;
+    case 'fw-map-filter':fw.mapFilter=v;if(v)state.mapViewScope='mine';state.mapHighlightedRouteId=null;state.mapLastView=null;render();break;
+    case 'fw-directory-filter':fw.filter=v;if(v)state.agencyViewScope='mine';render();break;
+    case 'ft-mode':fw.taskMode=v;fw.page=0;render();break;
+    case 'fr-date':fw.reportDate=v||todayKey();render();break;
+    case 'fw-import':importBackup(el.files[0]);el.value='';break;
+    default:return false;
+  }
+  return true;
+}
+document.addEventListener('click',async e=>{
+  const btn=e.target.closest('[data-field]');if(!btn||!currentRep())return;
+  e.preventDefault();e.stopPropagation();
+  const {field,id,office,index}=btn.dataset,i=Number(index);
+  const a=myOffice(id),r=myRoute(id),s=r?.stops[i],src=s&&myOffice(s.agencyId);
+  const v=state.visits.find(v=>v.id===id&&myOffice(v.agencyId)&&(!v.repId||v.repId===state.currentRepId));
+  const t=fieldStore().tasks.find(t=>t.id===id&&myOffice(t.agencyId));
+  switch(field){
+    case 'close':closeField();break;
+    case 'profile':profileModal(a);break;
+    case 'pin':if(state.mapBuildMode){closeField();focusAgencyOnMap(id)}else openMapView('',id);break;
+    case 'plan':planModal(a);break;
+    case 'save-plan':savePlan(a);break;
+    case 'new-task':taskModal(null,id);break;
+    case 'edit-task':if(t)taskModal(t);break;
+    case 'save-task':saveTask(btn,t);break;
+    case 'delete-task':if(t)showConfirmModal('Delete this follow-up?',()=>{
+      fieldStore().tasks=fieldStore().tasks.filter(x=>x.id!==id);
+      if(storeField())refreshField('Follow-up deleted');
+    });break;
+    case 'done':if(t){
+      finishTask(t,!t.done);
+      if(storeField())refreshField(t.done?'Follow-up completed':'Follow-up reopened');
+    }break;
+    case 'log':logModal(a);break;
+    case 'stop-log':if(src)logModal(src,r,i);break;
+    case 'edit-log':if(v)logModal(myOffice(v.agencyId),null,-1,v);break;
+    case 'save-log':if(a)saveLog(btn,a);break;
+    case 'recap':if(v)recapModal(v);break;
+    case 'remove-log':if(v)showConfirmModal('Remove this visit and its summary? Follow-ups are kept so you can still complete them.',()=>{
+      delete fieldStore().notes[id];if(!storeField())return;
+      state.visits=state.visits.filter(x=>x.id!==id);saveVisits();refreshField('Visit removed');
+    });break;
+    case 'copy':{
+      const el=by('fw-copy');
+      try{await navigator.clipboard.writeText(el.value);showToast('Copied')}
+      catch{el.focus();el.select();showToast('Text selected. Use Copy to finish.')}
+      break;
+    }
+    case 'report-download':downloadText('Territory-'+fw.reportRange+'-'+id+'.txt',by('fw-copy').value);break;
+    case 'print':{const section=document.createElement('p');section.id='fw-print-text';section.textContent=by('fw-copy').value;by('fw-copy').after(section);window.print();section.remove();break}
+    case 'complete':completeRoute(r);break;
+    case 'skip':if(src)skippedModal(src,r,i);break;
+    case 'skip-save':if(src)skipStop(r,i);break;
+    case 'nearby':if(src)replacementModal(r,i);break;
+    case 'replace':if(s&&s.skipped&&myOffice(office)&&!r.completed){
+      r.stops[i]={agencyId:office,time:s.time||'',minutes:s.minutes,confirmed:false};
+      delete state.driveTimeCache[r.id];saveRoutes();refreshField('Stop replaced · recheck drive times');
+    }break;
+    case 'prefs':savePrefs();break;
+    case 'schedule':applySchedule(r);break;
+    case 'confirm':if(s){s.confirmed=!s.confirmed;saveRoutes();render()}break;
+    case 'prior-day':fw.agenda--;render();break;
+    case 'next-day':fw.agenda++;render();break;
+    case 'this-day':fw.agenda=0;render();break;
+    case 'route':if(r){state.tab='routes';state.editingRouteId=r.id;closeField();render();window.scrollTo(0,0)}break;
+    case 'tile':
+      if(id==='confirm'){by('fw-confirm').open=true;scrollFW('fw-confirm')}
+      else if(id==='agenda'){fw.agenda=0;render();scrollFW('fw-agenda')}
+      else if(id==='due'){fw.filter='due';state.agencyViewScope='mine';state.agencyViewMode='list';state.agencySearch='';goField('agencies')}
+      else{fw.taskMode=id;fw.page=0;render();scrollFW('fw-queue')}
+      break;
+    case 'page':fw.page=+id;render();scrollFW('fw-queue');break;
+    case 'directory':fw.filter='';state.agencySearch='';state.agencyViewScope='mine';state.agencyViewMode='list';goField('agencies');break;
+    case 'storage':goField('settings');break;
+    case 'ical':exportReminders();break;
+    case 'map':openMapView();break;
+    case 'due-map':openMapView('free');break;
+    case 'calendar':openRouteDate(id);break;
+    case 'reports':fw.reportRange='week';fw.reportDate=todayKey();goField('dashboard');break;
+    case 'report-kind':fw.reportRange=id;fw.reportDate=todayKey();render();break;
+    case 'period':fw.reportDate=id;render();break;
+    case 'export':downloadText('Field-notes-'+todayKey()+'.json',JSON.stringify({format:'field-notes-1',rep:state.currentRepId,db:fieldStore()}),'application/json');break;
+    case 'import':by('fw-import').click();break;
+  }
+},true);
+
+
+function exportReminders(){
+  const data=outstanding();
+  if(!data.length)return showToast('No open follow-ups');
+  showConfirmModal('Create a calendar file for '+data.length+' open follow-ups? Each event includes the office name only. Events start at 9 AM local time on the due date. Import the file once in your approved calendar. Later edits and completions do not update imported events.',()=>{
+    const stamp=new Date().toISOString().replace(/[-:]/g,'').split('.')[0]+'Z';
+    const rows=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Field Route Manifest//Follow-ups//EN','CALSCALE:GREGORIAN'];
+    const safe=v=>String(v).replace(/\\/g,'\\\\').replace(/[\r\n]+/g,'\\n').replace(/[,;]/g,'\\$&');
+    for(const t of data){
+      const when=t.due.replace(/-/g,'');
+      rows.push('BEGIN:VEVENT','UID:'+safe(t.id)+'@agency-visit-planner','DTSTAMP:'+stamp,'DTSTART:'+when+'T090000','DTEND:'+when+'T091500','TRANSP:TRANSPARENT',
+        'SUMMARY:Follow up with '+safe(myOffice(t.agencyId).name),'BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:Agency follow-up','TRIGGER:PT0S','END:VALARM','END:VEVENT');
+    }
+    rows.push('END:VCALENDAR','');
+    const fold=line=>{
+      const encoder=new TextEncoder();let parts=[],part='';
+      for(const ch of line){if(encoder.encode(part+ch).length>75){parts.push(part);part=' '}part+=ch}
+      parts.push(part);return parts.join('\r\n');
+    };
+    downloadText('Follow-ups-'+todayKey()+'.ics',rows.map(fold).join('\r\n'),'text/calendar');closeField();
+  },'Export calendar',false);
+}
+
 
 let resizeDebounce = null;
 window.addEventListener('resize', () => {
